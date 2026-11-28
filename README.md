@@ -28,13 +28,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Fast convergence and information-theoretic sample complexity](#1-fast-convergence-and-information-theoretic-sample-complexity) | 34 | 0 | 0 | 0 | 34 |
+| [1. Fast convergence and information-theoretic sample complexity](#1-fast-convergence-and-information-theoretic-sample-complexity) | 33 | 0 | 0 | 0 | 33 |
 | [2. Statistical consistency and model misspecification](#2-statistical-consistency-and-model-misspecification) | 36 | 0 | 0 | 0 | 36 |
-| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 71 | 1 | 0 | 2 | 68 |
+| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 70 | 1 | 0 | 2 | 67 |
 | [4. Identifiability and consistency under insertion–deletion models](#4-identifiability-and-consistency-under-insertiondeletion-models) | 10 | 0 | 0 | 0 | 10 |
 | [5. Asymptotic inference near singularities and boundaries](#5-asymptotic-inference-near-singularities-and-boundaries) | 3 | 0 | 0 | 1 | 2 |
 | [6. Random phylogenies](#6-random-phylogenies) | 28 | 0 | 0 | 1 | 27 |
-| **All** | **182** | **1** | **0** | **4** | **177** |
+| **All** | **180** | **1** | **0** | **4** | **175** |
 
 <!-- END catalog:summary -->
 
@@ -72,7 +72,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Daskalakis, Mossel, Roch (2011), [Evolutionary Trees and the Ising Model on the Bethe Lattice: A Proof of Steel's Conjecture](https://doi.org/10.1007/s00440-009-0246-2)
 - [ ] Mossel, Roch, Sly (2011), [On the Inference of Large Phylogenies with Long Branches: How Long Is Too Long?](https://doi.org/10.1007/s11538-010-9584-6)
 - [ ] Peres, Roch (2011), [Reconstruction on Trees: Exponential Moment Bounds for Linear Estimators](https://doi.org/10.1214/ecp.v16-1630)
-- [ ] Hyun, Burgos (2012), [Examining the Sample Complexity of the Maximum Likelihood Estimator in Phylogenetic Tree Reconstruction](https://www.semanticscholar.org/paper/8e2631544542afb92ed44c69ad0da27945d5ea6f)
 - [ ] Gronau, Moran, Snir (2012), [Fast and Reliable Reconstruction of Phylogenetic Trees with Indistinguishable Edges](https://doi.org/10.1002/rsa.20372)
 - [ ] Dasarathy, Nowak, Roch (2014), [New sample complexity bounds for phylogenetic inference from multiple loci](https://doi.org/10.1109/isit.2014.6875191)
 - [ ] Xi et al. (2015), [Stochastic safety radius on Neighbor-Joining method and Balanced Minimal Evolution on small trees](https://arxiv.org/abs/1507.08734)
@@ -131,7 +130,6 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Pamilo, Nei (1988), [Relationships between gene trees and species trees](https://doi.org/10.1093/oxfordjournals.molbev.a040517)
 - [ ] Takahata (1989), [Gene Genealogy in Three Related Populations: Consistency Probability Between Gene and Population Trees](https://doi.org/10.1093/genetics/122.4.957)
 - [ ] Simonsen, Churchill (1997), [A Markov Chain Model of Coalescence with Recombination](https://doi.org/10.1006/tpbi.1997.1307)
-- [ ] ★ Griffiths, Marjoram (1997), [An Ancestral Recombination Graph](https://doi.org/10.1007/978-1-4757-2609-1_16)
 - [ ] Maddison (1997), [Gene Trees in Species Trees](https://doi.org/10.1093/sysbio/46.3.523)
 - [ ] Rosenberg (2002), [The probability of topological concordance of gene trees and species trees.](https://doi.org/10.1006/tpbi.2001.1568)
 - [ ] ★ Degnan, Salter (2005), [Gene Tree Distributions Under the Coalescent Process](https://doi.org/10.1111/j.0014-3820.2005.tb00891.x), partly covered by lean4-phylogenetics
