@@ -31,8 +31,8 @@
 #               before the paper's inventory; its Phase 1 completes the list here
 #   covered_by  what is already formalized, and where
 #   note        anything else
-#   landmark    true for a landmark of the field, on the maintainer's catalogue's shorter route
-#               through it
+#   starred     true for a starred paper, on the maintainer's catalogue's shorter route through
+#               the field
 
 [[family]]
 id = 1
@@ -75,7 +75,7 @@ url = "https://doi.org/10.1002/(SICI)1098-2418(199903)14:2%3C153::AID-RSA3%3E3.0
 kind = "theory+algorithm"
 root = "Erdos1999Part1"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "erdos1999-part2"
@@ -101,7 +101,7 @@ url = "https://doi.org/10.1214/aoap/1019487349"
 kind = "theory"
 root = "Evans2000"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "warnow2001"
@@ -199,7 +199,7 @@ url = "https://doi.org/10.1214/009117904000000153"
 kind = "theory"
 root = "Janson2004"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "mezard2005"
@@ -296,7 +296,7 @@ url = "https://doi.org/10.1007/s00440-009-0246-2"
 kind = "theory+algorithm"
 root = "Daskalakis2011"
 status = "todo"
-landmark = true
+starred = true
 note = "First as Optimal Phylogenetic Reconstruction, in STOC 2006 (https://doi.org/10.1145/1132516.1132540; arXiv math/0509575)."
 
 [[paper]]
@@ -430,7 +430,7 @@ url = "https://doi.org/10.1214/22-aap1805"
 kind = "theory"
 root = "Fan2022"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "mossel2023"
@@ -495,7 +495,7 @@ url = "https://doi.org/10.2307/2412923"
 kind = "theory"
 root = "Felsenstein1978"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "cavender1981"
@@ -932,7 +932,7 @@ url = "https://doi.org/10.1016/0040-5809(83)90013-8"
 kind = "theory"
 root = "Hudson1983"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "pamilo1988"
@@ -945,7 +945,7 @@ url = "https://doi.org/10.1093/oxfordjournals.molbev.a040517"
 kind = "theory"
 root = "Pamilo1988"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "takahata1989"
@@ -982,7 +982,7 @@ url = "https://doi.org/10.1007/978-1-4757-2609-1_16"
 kind = "theory"
 root = "Griffiths1997"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "maddison1997"
@@ -1019,7 +1019,7 @@ url = "https://doi.org/10.1111/j.0014-3820.2005.tb00891.x"
 kind = "theory+algorithm"
 root = "Degnan2005"
 status = "partial"
-landmark = true
+starred = true
 covered_by = [
   { repo = "lean4-phylogenetics", what = "the form of their formula: the probability of a gene tree is a sum over coalescent histories of products of the `g_ij`, with positive rational coefficients, in the form of Allman, Degnan, Rhodes 2011, Section 3; their coefficients are not computed (Phylogenetics/MSC/History.lean)" },
 ]
@@ -1035,7 +1035,7 @@ url = "https://doi.org/10.1371/journal.pgen.0020068"
 kind = "theory"
 root = "Degnan2006"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "slatkin2006"
@@ -1060,7 +1060,7 @@ url = "https://doi.org/10.1080/10635150601146041"
 kind = "theory"
 root = "Kubatko2007"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "rosenberg2008"
@@ -1085,7 +1085,7 @@ url = "https://doi.org/10.1016/j.tree.2009.01.009"
 kind = "theory"
 root = "Degnan2009Gene"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "mccormack2009"
@@ -1123,7 +1123,7 @@ kind = "theory"
 root = "Allman2011"
 repo = "lean4-allman2011"
 status = "formalized"
-landmark = true
+starred = true
 commit = "d4ada2c6cbbb5b8629eb9740dc5d5a9984a06a78"
 covered_by = [
   { repo = "lean4-phylogenetics", what = "its general parts: Kingman's coalescent with the probabilities `g_ij` and Tavaré's formula, the multispecies coalescent, coalescent histories and the polynomiality of gene tree probabilities (Section 3), and the determination of an unrooted tree by its quartets (Phylogenetics/Coalescent/, Phylogenetics/MSC/, Phylogenetics/Hierarchy/Quartets.lean)" },
@@ -1488,7 +1488,7 @@ url = "https://doi.org/10.1093/sysbio/syy061"
 kind = "theory"
 root = "Roch2019"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "allman2020"
@@ -1834,7 +1834,7 @@ url = "https://doi.org/10.1371/currents.RRN1308"
 kind = "theory"
 root = "Warnow2012"
 status = "todo"
-landmark = true
+starred = true
 note = "Even with the true alignment, maximum likelihood that treats gaps as missing data need not estimate the tree consistently."
 
 [[paper]]
@@ -1848,7 +1848,7 @@ url = "https://doi.org/10.1214/12-aap852"
 kind = "theory"
 root = "Daskalakis2013"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "hossain2015"
@@ -1982,7 +1982,7 @@ url = "https://doi.org/10.1098/rstb.1925.0002"
 kind = "theory"
 root = "Yule1925"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "ewens1972"
@@ -1995,7 +1995,7 @@ url = "https://doi.org/10.1016/0040-5809(72)90035-4"
 kind = "theory"
 root = "Ewens1972"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "watterson1975"
@@ -2008,7 +2008,7 @@ url = "https://doi.org/10.1016/0040-5809(75)90020-9"
 kind = "theory"
 root = "Watterson1975"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "kingman1982"
@@ -2021,7 +2021,7 @@ url = "https://doi.org/10.1016/0304-4149(82)90011-4"
 kind = "theory"
 root = "Kingman1982"
 status = "partial"
-landmark = true
+starred = true
 covered_by = [
   { repo = "lean4-phylogenetics", what = "Kingman's coalescent on forests as a continuous-time Markov chain, its consistency under restriction to fewer lineages, and its factorization into the pure death process of the number of lineages and the jump chain of uniform merges (Phylogenetics/Coalescent/)" },
 ]
@@ -2037,7 +2037,7 @@ url = "https://doi.org/10.1093/genetics/105.2.437"
 kind = "theory"
 root = "Tajima1983"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "tavare1984"
@@ -2074,7 +2074,7 @@ url = "https://www.stat.berkeley.edu/~aldous/Papers/me69.pdf"
 kind = "theory"
 root = "Aldous1996"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "mckenzie2000"
