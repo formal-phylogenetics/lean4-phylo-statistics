@@ -4,9 +4,10 @@
 #
 # Started on 2026-11-25 from the maintainer's division of the collection into hubs of inference and
 # hubs of theory. The families, their papers and the order of the papers in each, by year, are those
-# of the maintainer's catalogue of the field (2026-11-28). The citations of the entries made before
-# it were checked against Crossref; the others are the catalogue's. Each formalization records the
-# exact citation in its Phase 0, and corrects the entry here.
+# of the maintainer's catalogue of the field (2026-11-28), but for its drafts, which are not
+# published. The citations of the entries made before it were checked against Crossref; the others
+# are the catalogue's. Each formalization records the exact citation in its Phase 0, and corrects
+# the entry here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
@@ -1764,21 +1765,9 @@ root = "Marsot2026"
 status = "todo"
 
 [[paper]]
-id = "wicked-forests"
-family = 3
-order = 71
-authors = "random-notes contributors"
-year = "2026"
-title = "How large can a wicked forest be? Sharp growth for rooted and unrooted observations, finite extrema, and species-tree recovery"
-url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/wicked-forests/paper.tex"
-kind = "theory"
-root = "WickedForests"
-status = "todo"
-
-[[paper]]
 id = "he2026"
 family = 3
-order = 72
+order = 71
 authors = "He, Scornavacca, Chan"
 year = "2026"
 title = "The effect of gene tree dependence on summary methods for species tree inference"
@@ -2279,21 +2268,9 @@ root = "Devroye2025"
 status = "todo"
 
 [[paper]]
-id = "pda-colless"
-family = 6
-order = 27
-authors = "random-notes contributors"
-year = "2026"
-title = "Exact moments of the Colless index under the uniform phylogenetic tree model"
-url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/pda-colless/paper.tex"
-kind = "theory"
-root = "PdaColless"
-status = "todo"
-
-[[paper]]
 id = "bauman2026-expected"
 family = 6
-order = 28
+order = 27
 authors = "Bauman, Rosenberg"
 year = "2026"
 title = "Expected value of the Sackin index under biased speciation models"
@@ -2305,7 +2282,7 @@ status = "todo"
 [[paper]]
 id = "kleinbolting2026"
 family = 6
-order = 29
+order = 28
 authors = "Kleinbölting, Goldenfeld, Berg"
 year = "2026"
 title = "Power-laws in phylogenetic trees and the preferential coalescent"

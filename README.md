@@ -30,11 +30,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Fast convergence and information-theoretic sample complexity](#1-fast-convergence-and-information-theoretic-sample-complexity) | 34 | 0 | 0 | 0 | 34 |
 | [2. Statistical consistency and model misspecification](#2-statistical-consistency-and-model-misspecification) | 36 | 0 | 0 | 0 | 36 |
-| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 72 | 1 | 0 | 2 | 69 |
+| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 71 | 1 | 0 | 2 | 68 |
 | [4. Identifiability and consistency under insertion–deletion models](#4-identifiability-and-consistency-under-insertiondeletion-models) | 10 | 0 | 0 | 0 | 10 |
 | [5. Asymptotic inference near singularities and boundaries](#5-asymptotic-inference-near-singularities-and-boundaries) | 3 | 0 | 0 | 1 | 2 |
-| [6. Random phylogenies](#6-random-phylogenies) | 29 | 0 | 0 | 1 | 28 |
-| **All** | **184** | **1** | **0** | **4** | **179** |
+| [6. Random phylogenies](#6-random-phylogenies) | 28 | 0 | 0 | 1 | 27 |
+| **All** | **182** | **1** | **0** | **4** | **177** |
 
 <!-- END catalog:summary -->
 
@@ -195,7 +195,6 @@ the sample complexity of ASTRAL is with ASTRAL, in
 - [ ] Dinh, Baños (2025), [Misspecification Strikes: ASTRAL Can Mislead in the Presence of Hybridization, Even for Nonanomalous Scenarios](https://doi.org/10.1093/molbev/msaf049), partly covered by lean4-tob-qmc
 - [ ] McNulty (2026), [An Improved Bipartition Cover Bound for the Multispecies Coalescent Model](https://arxiv.org/abs/2604.09509)
 - [ ] Marsot, Boussau, de Vienne (2026), [Horizontal transfers can reveal ghost birth events and complete species trees](https://doi.org/10.64898/2026.10.12.758438)
-- [ ] random-notes contributors (2026), [How large can a wicked forest be? Sharp growth for rooted and unrooted observations, finite extrema, and species-tree recovery](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/wicked-forests/paper.tex)
 - [ ] He, Scornavacca, Chan (2026), [The effect of gene tree dependence on summary methods for species tree inference](https://doi.org/10.24072/pcjournal.694)
 
 ### 4. Identifiability and consistency under insertion–deletion models
@@ -245,7 +244,6 @@ the sample complexity of ASTRAL is with ASTRAL, in
 - [ ] Bienvenu (2025), [Mathematically tractable models of random phylogenetic networks: an overview of some recent developments](https://doi.org/10.1098/rstb.2023.0301)
 - [ ] Fuchs (2025), [Shape parameters of evolutionary trees in theoretical computer science](https://doi.org/10.1098/rstb.2023.0304)
 - [ ] Devroye et al. (2025), [Tree height and the asymptotic mean of the Colijn–Plazzotta rank of unlabeled binary rooted trees](https://doi.org/10.1007/s11538-025-01538-7)
-- [ ] random-notes contributors (2026), [Exact moments of the Colless index under the uniform phylogenetic tree model](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/pda-colless/paper.tex)
 - [ ] Bauman, Rosenberg (2026), [Expected value of the Sackin index under biased speciation models](https://doi.org/10.1007/s00285-026-02465-4)
 - [ ] Kleinbölting, Goldenfeld, Berg (2026), [Power-laws in phylogenetic trees and the preferential coalescent](https://doi.org/10.1103/5n1r-1vkb)
 
