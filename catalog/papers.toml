@@ -1,16 +1,18 @@
 # The papers of this hub, one [[paper]] per repository to be, grouped by family: the statistical
-# limits of phylogenetic inference, its consistency and sample complexity, and the asymptotics of
-# its tests.
+# limits of phylogenetic inference, its consistency and sample complexity, the asymptotics of its
+# tests, and the random phylogenies that models of evolution generate.
 #
 # Started on 2026-11-25 from the maintainer's division of the collection into hubs of inference and
-# hubs of theory. Authors, years, titles and links were checked against Crossref. Each formalization
-# records the exact citation in its Phase 0, and corrects the entry here.
+# hubs of theory. The families, their papers and the order of the papers in each, by year, are those
+# of the maintainer's catalogue of the field (2026-11-28). The citations of the entries made before
+# it were checked against Crossref; the others are the catalogue's. Each formalization records the
+# exact citation in its Phase 0, and corrects the entry here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
 #               one, otherwise first author and year, with a keyword when two papers would share it
 #   family      the [[family]] it belongs to (each paper is in exactly one)
-#   order       its place in the family, by priority
+#   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (a consistency, sample-complexity or impossibility theorem),
 #               "theory+algorithm", or "method"
@@ -51,6 +53,10 @@ priority = "high"
 id = 5
 title = "Asymptotic inference near singularities and boundaries"
 
+[[family]]
+id = 6
+title = "Random phylogenies"
+
 # ---------------------------------------------------------------------------------------------
 # 1. Fast convergence and information-theoretic sample complexity
 # ---------------------------------------------------------------------------------------------
@@ -81,9 +87,21 @@ status = "todo"
 builds_on = ["erdos1999-part1"]
 
 [[paper]]
-id = "warnow2001"
+id = "evans2000"
 family = 1
 order = 3
+authors = "Evans et al."
+year = "2000"
+title = "Broadcasting on trees and the Ising model"
+url = "https://doi.org/10.1214/aoap/1019487349"
+kind = "theory"
+root = "Evans2000"
+status = "todo"
+
+[[paper]]
+id = "warnow2001"
+family = 1
+order = 4
 authors = "Warnow, Moret, St. John"
 year = "2001"
 title = "Absolute Convergence: True Trees from Short Sequences"
@@ -96,7 +114,7 @@ note = "In the proceedings of SODA 2001, with no DOI: the link is the ACM Digita
 [[paper]]
 id = "nakhleh2001"
 family = 1
-order = 4
+order = 5
 authors = "Nakhleh et al."
 year = "2001"
 title = "Designing Fast Converging Phylogenetic Methods"
@@ -106,9 +124,45 @@ root = "Nakhleh2001"
 status = "todo"
 
 [[paper]]
+id = "mossel2001"
+family = 1
+order = 6
+authors = "Mossel"
+year = "2001"
+title = "Reconstruction on Trees: Beating the Second Eigenvalue"
+url = "https://doi.org/10.1214/aoap/998926994"
+kind = "theory"
+root = "Mossel2001"
+status = "todo"
+
+[[paper]]
+id = "moret2002"
+family = 1
+order = 7
+authors = "Moret, Roshan, Warnow"
+year = "2002"
+title = "Sequence-Length Requirements for Phylogenetic Methods"
+url = "https://doi.org/10.1007/3-540-45784-4_26"
+kind = "theory"
+root = "Moret2002"
+status = "todo"
+
+[[paper]]
+id = "mossel2003"
+family = 1
+order = 8
+authors = "Mossel, Peres"
+year = "2003"
+title = "Information flow on trees"
+url = "https://doi.org/10.1214/aoap/1060202828"
+kind = "theory"
+root = "Mossel2003"
+status = "todo"
+
+[[paper]]
 id = "mossel2004"
 family = 1
-order = 5
+order = 9
 authors = "Mossel"
 year = "2004"
 title = "Phase Transitions in Phylogeny"
@@ -118,9 +172,69 @@ root = "Mossel2004"
 status = "todo"
 
 [[paper]]
+id = "mossel2004-phase"
+family = 1
+order = 10
+authors = "Mossel, Steel"
+year = "2004"
+title = "A phase transition for a random cluster model on phylogenetic trees"
+url = "https://doi.org/10.1016/j.mbs.2003.10.004"
+kind = "theory"
+root = "Mossel2004Phase"
+status = "todo"
+
+[[paper]]
+id = "janson2004"
+family = 1
+order = 11
+authors = "Janson, Mossel"
+year = "2004"
+title = "Robust reconstruction on trees is determined by the second eigenvalue"
+url = "https://doi.org/10.1214/009117904000000153"
+kind = "theory"
+root = "Janson2004"
+status = "todo"
+
+[[paper]]
+id = "mezard2005"
+family = 1
+order = 12
+authors = "Mézard, Montanari"
+year = "2005"
+title = "Reconstruction on Trees and Spin Glass Transition"
+url = "https://doi.org/10.1007/s10955-006-9162-3"
+kind = "theory"
+root = "Mezard2005"
+status = "todo"
+
+[[paper]]
+id = "lacey2006"
+family = 1
+order = 13
+authors = "Lacey, Chang"
+year = "2006"
+title = "A signal-to-noise analysis of phylogeny estimation by neighbor-joining: Insufficiency of polynomial length sequences"
+url = "https://doi.org/10.1016/j.mbs.2005.11.003"
+kind = "theory"
+root = "Lacey2006"
+status = "todo"
+
+[[paper]]
+id = "daskalakis2006"
+family = 1
+order = 14
+authors = "Daskalakis, Mossel, Roch"
+year = "2006"
+title = "Optimal phylogenetic reconstruction"
+url = "https://doi.org/10.1145/1132516.1132540"
+kind = "theory"
+root = "Daskalakis2006"
+status = "todo"
+
+[[paper]]
 id = "mossel2007"
 family = 1
-order = 6
+order = 15
 authors = "Mossel"
 year = "2007"
 title = "Distorted Metrics on Trees and Phylogenetic Forests"
@@ -130,9 +244,21 @@ root = "Mossel2007"
 status = "todo"
 
 [[paper]]
+id = "roch2008"
+family = 1
+order = 16
+authors = "Roch"
+year = "2008"
+title = "Sequence Length Requirement of Distance-Based Phylogeny Reconstruction: Breaking the Polynomial Barrier"
+url = "https://doi.org/10.1109/focs.2008.77"
+kind = "theory"
+root = "Roch2008"
+status = "todo"
+
+[[paper]]
 id = "roch2010"
 family = 1
-order = 7
+order = 17
 authors = "Roch"
 year = "2010"
 title = "Toward Extracting All Phylogenetic Information from Matrices of Evolutionary Distances"
@@ -142,9 +268,21 @@ root = "Roch2010"
 status = "todo"
 
 [[paper]]
+id = "bhatnagar2011"
+family = 1
+order = 18
+authors = "Bhatnagar, Maneva"
+year = "2011"
+title = "A Computational Method for Bounding the Probability of Reconstruction on Trees"
+url = "https://doi.org/10.1137/090751244"
+kind = "theory"
+root = "Bhatnagar2011"
+status = "todo"
+
+[[paper]]
 id = "daskalakis2011"
 family = 1
-order = 8
+order = 19
 authors = "Daskalakis, Mossel, Roch"
 year = "2011"
 title = "Evolutionary Trees and the Ising Model on the Bethe Lattice: A Proof of Steel's Conjecture"
@@ -157,7 +295,7 @@ note = "First as Optimal Phylogenetic Reconstruction, in STOC 2006 (https://doi.
 [[paper]]
 id = "mossel2011"
 family = 1
-order = 9
+order = 20
 authors = "Mossel, Roch, Sly"
 year = "2011"
 title = "On the Inference of Large Phylogenies with Long Branches: How Long Is Too Long?"
@@ -167,9 +305,33 @@ root = "Mossel2011"
 status = "todo"
 
 [[paper]]
+id = "peres2011"
+family = 1
+order = 21
+authors = "Peres, Roch"
+year = "2011"
+title = "Reconstruction on Trees: Exponential Moment Bounds for Linear Estimators"
+url = "https://doi.org/10.1214/ecp.v16-1630"
+kind = "theory"
+root = "Peres2011"
+status = "todo"
+
+[[paper]]
+id = "hyun2012"
+family = 1
+order = 22
+authors = "Hyun, Burgos"
+year = "2012"
+title = "Examining the Sample Complexity of the Maximum Likelihood Estimator in Phylogenetic Tree Reconstruction"
+url = "https://www.semanticscholar.org/paper/8e2631544542afb92ed44c69ad0da27945d5ea6f"
+kind = "theory"
+root = "Hyun2012"
+status = "todo"
+
+[[paper]]
 id = "gronau2012"
 family = 1
-order = 10
+order = 23
 authors = "Gronau, Moran, Snir"
 year = "2012"
 title = "Fast and Reliable Reconstruction of Phylogenetic Trees with Indistinguishable Edges"
@@ -179,15 +341,135 @@ root = "Gronau2012"
 status = "todo"
 
 [[paper]]
+id = "dasarathy2014"
+family = 1
+order = 24
+authors = "Dasarathy, Nowak, Roch"
+year = "2014"
+title = "New sample complexity bounds for phylogenetic inference from multiple loci"
+url = "https://doi.org/10.1109/isit.2014.6875191"
+kind = "theory"
+root = "Dasarathy2014"
+status = "todo"
+
+[[paper]]
+id = "xi2015"
+family = 1
+order = 25
+authors = "Xi et al."
+year = "2015"
+title = "Stochastic safety radius on Neighbor-Joining method and Balanced Minimal Evolution on small trees"
+url = "https://arxiv.org/abs/1507.08734"
+kind = "theory+algorithm"
+root = "Xi2015"
+status = "todo"
+
+[[paper]]
 id = "roch2017"
 family = 1
-order = 11
+order = 26
 authors = "Roch, Sly"
 year = "2017"
 title = "Phase Transition in the Sample Complexity of Likelihood-Based Phylogeny Inference"
 url = "https://doi.org/10.1007/s00440-017-0793-x"
 kind = "theory"
 root = "Roch2017"
+status = "todo"
+
+[[paper]]
+id = "roch2019-handson"
+family = 1
+order = 27
+authors = "Roch"
+year = "2019"
+title = "Hands-on Introduction to Sequence-Length Requirements in Phylogenetics"
+url = "https://doi.org/10.1007/978-3-030-10837-3_4"
+kind = "theory"
+root = "Roch2019Handson"
+status = "todo"
+
+[[paper]]
+id = "davidson2020"
+family = 1
+order = 28
+authors = "Davidson, del Campo"
+year = "2020"
+title = "Combinatorial and Computational Investigations of Neighbor-Joining Bias"
+url = "https://doi.org/10.3389/fgene.2020.584785"
+kind = "theory+algorithm"
+root = "Davidson2020"
+status = "todo"
+
+[[paper]]
+id = "koehler2021"
+family = 1
+order = 29
+authors = "Koehler, Mossel"
+year = "2021"
+title = "Reconstruction on Trees and Low-Degree Polynomials"
+url = "https://arxiv.org/abs/2109.06915"
+kind = "theory"
+root = "Koehler2021"
+status = "todo"
+
+[[paper]]
+id = "fan2022"
+family = 1
+order = 30
+authors = "Fan, Legried, Roch"
+year = "2022"
+title = "An impossibility result for phylogeny reconstruction from k-mer counts"
+url = "https://doi.org/10.1214/22-aap1805"
+kind = "theory"
+root = "Fan2022"
+status = "todo"
+
+[[paper]]
+id = "mossel2023"
+family = 1
+order = 31
+authors = "Mossel, Sly, Sohn"
+year = "2023"
+title = "Exact Phase Transitions for Stochastic Block Models and Reconstruction on Trees"
+url = "https://doi.org/10.1145/3564246.3585155"
+kind = "theory"
+root = "Mossel2023"
+status = "todo"
+
+[[paper]]
+id = "arvanitakis2026-optimal"
+family = 1
+order = 32
+authors = "Arvanitakis et al."
+year = "2026"
+title = "Optimal Phylogenetic Reconstruction from Sampled Quartets"
+url = "https://doi.org/10.1145/3798129.3800885"
+kind = "theory"
+root = "Arvanitakis2026Optimal"
+status = "todo"
+
+[[paper]]
+id = "lee2026"
+family = 1
+order = 33
+authors = "Lee"
+year = "2026"
+title = "Robust Reconstruction on Trees with a Growing Alphabet"
+url = "https://arxiv.org/abs/2609.33263"
+kind = "theory"
+root = "Lee2026"
+status = "todo"
+
+[[paper]]
+id = "openai2026"
+family = 1
+order = 34
+authors = "OpenAI"
+year = "2026"
+title = "The Reconstruction Threshold for the Ferromagnetic Four-State Potts Model"
+url = "https://github.com/openai/math/tree/main/preprints/The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026"
+kind = "theory"
+root = "Openai2026"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -207,9 +489,177 @@ root = "Felsenstein1978"
 status = "todo"
 
 [[paper]]
-id = "kolaczkowski2004"
+id = "cavender1981"
 family = 2
 order = 2
+authors = "Cavender"
+year = "1981"
+title = "Tests of phylogenetic hypotheses under generalized models"
+url = "https://doi.org/10.1016/0025-5564(81)90087-0"
+kind = "theory"
+root = "Cavender1981"
+status = "todo"
+
+[[paper]]
+id = "charleston1993"
+family = 2
+order = 3
+authors = "Charleston, Hendy, Penny"
+year = "1993"
+title = "Neighbor-Joining Uses the Optimal Weight for Net Divergence"
+url = "https://doi.org/10.1006/mpev.1993.1002"
+kind = "theory"
+root = "Charleston1993"
+status = "todo"
+
+[[paper]]
+id = "rzhetsky1993"
+family = 2
+order = 4
+authors = "Rzhetsky, Nei"
+year = "1993"
+title = "Theoretical foundation of the minimum-evolution method of phylogenetic inference."
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a040056"
+kind = "theory"
+root = "Rzhetsky1993"
+status = "todo"
+
+[[paper]]
+id = "yang1994-statistical"
+family = 2
+order = 5
+authors = "Yang"
+year = "1994"
+title = "Statistical Properties of the Maximum Likelihood Method of Phylogenetic Estimation and Comparison with Distance Matrix Methods"
+url = "https://doi.org/10.2307/2413672"
+kind = "theory"
+root = "Yang1994Statistical"
+status = "todo"
+
+[[paper]]
+id = "steel1994-maximum"
+family = 2
+order = 6
+authors = "Steel"
+year = "1994"
+title = "The Maximum Likelihood Point for a Phylogenetic Tree is not Unique"
+url = "https://doi.org/10.2307/2413552"
+kind = "theory"
+root = "Steel1994Maximum"
+status = "todo"
+
+[[paper]]
+id = "chang1996-inconsistency"
+family = 2
+order = 7
+authors = "Chang"
+year = "1996"
+title = "Inconsistency of evolutionary tree topology reconstruction methods when substitution rates vary across characters"
+url = "https://doi.org/10.1016/0025-5564(95)00172-7"
+kind = "theory"
+root = "Chang1996Inconsistency"
+status = "todo"
+
+[[paper]]
+id = "givnish1997"
+family = 2
+order = 8
+authors = "Givnish, Sytsma"
+year = "1997"
+title = "Consistency, Characters, and the Likelihood of Correct Phylogenetic Inference"
+url = "https://doi.org/10.1006/mpev.1997.0409"
+kind = "theory"
+root = "Givnish1997"
+status = "todo"
+
+[[paper]]
+id = "rogers1997"
+family = 2
+order = 9
+authors = "Rogers"
+year = "1997"
+title = "On the Consistency of Maximum Likelihood Estimation of Phylogenetic Trees from Nucleotide Sequences"
+url = "https://doi.org/10.2307/2413629"
+kind = "theory"
+root = "Rogers1997"
+status = "todo"
+
+[[paper]]
+id = "chor2000-maxima"
+family = 2
+order = 10
+authors = "Chor et al."
+year = "2000"
+title = "Multiple maxima of likelihood in phylogenetic trees"
+url = "https://doi.org/10.1145/332306.332353"
+kind = "theory"
+root = "Chor2000Maxima"
+status = "todo"
+
+[[paper]]
+id = "chor2000-likelihood"
+family = 2
+order = 11
+authors = "Chor et al."
+year = "2000"
+title = "Multiple Maxima of Likelihood in Phylogenetic Trees: An Analytic Approach"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a026252"
+kind = "theory"
+root = "Chor2000Likelihood"
+status = "todo"
+
+[[paper]]
+id = "swofford2001"
+family = 2
+order = 12
+authors = "Swofford et al."
+year = "2001"
+title = "Bias in Phylogenetic Estimation and Its Relevance to the Choice between Parsimony and Likelihood Methods"
+url = "https://doi.org/10.1080/106351501750435086"
+kind = "theory"
+root = "Swofford2001"
+status = "todo"
+
+[[paper]]
+id = "rogers2001"
+family = 2
+order = 13
+authors = "Rogers"
+year = "2001"
+title = "Maximum Likelihood Estimation of Phylogenetic Trees Is Consistent When Substitution Rates Vary According to the Invariable Sites plus Gamma Distribution"
+url = "https://doi.org/10.1080/106351501753328839"
+kind = "theory"
+root = "Rogers2001"
+status = "todo"
+
+[[paper]]
+id = "hendy2003"
+family = 2
+order = 14
+authors = "Hendy, Holland"
+year = "2003"
+title = "Upper bounds on maximum likelihood for phylogenetic trees."
+url = "https://doi.org/10.1093/bioinformatics/btg1062"
+kind = "theory"
+root = "Hendy2003"
+status = "todo"
+
+[[paper]]
+id = "susko2004"
+family = 2
+order = 15
+authors = "Susko"
+year = "2004"
+title = "On Inconsistency of the Neighbor-Joining, Least Squares, and Minimum Evolution Estimation When Substitution Processes Are Incorrectly Modeled"
+url = "https://doi.org/10.1093/molbev/msh159"
+kind = "theory"
+root = "Susko2004"
+status = "todo"
+
+[[paper]]
+id = "kolaczkowski2004"
+family = 2
+order = 16
 authors = "Kolaczkowski, Thornton"
 year = "2004"
 title = "Performance of Maximum Parsimony and Likelihood Phylogenetics When Evolution Is Heterogeneous"
@@ -219,9 +669,45 @@ root = "Kolaczkowski2004"
 status = "todo"
 
 [[paper]]
+id = "zhou2006"
+family = 2
+order = 17
+authors = "Zhou et al."
+year = "2006"
+title = "Evidence of Multiple Maximum Likelihood Points for a Phylogenetic Tree"
+url = "https://doi.org/10.1109/bibe.2006.253334"
+kind = "theory"
+root = "Zhou2006"
+status = "todo"
+
+[[paper]]
+id = "steel2006"
+family = 2
+order = 18
+authors = "Steel, Penny"
+year = "2006"
+title = "Maximum parsimony and the phylogenetic information in multistate characters"
+url = "https://doi.org/10.1093/acprof:oso/9780199297306.003.0009"
+kind = "theory"
+root = "Steel2006"
+status = "todo"
+
+[[paper]]
+id = "britton2007"
+family = 2
+order = 19
+authors = "Britton et al."
+year = "2007"
+title = "Bayesian support is larger than bootstrap support in phylogenetic inference: a mathematical argument"
+url = "https://doi.org/10.1093/imammb/dqm008"
+kind = "theory"
+root = "Britton2007"
+status = "todo"
+
+[[paper]]
 id = "stefankovic2007-pitfalls"
 family = 2
-order = 3
+order = 20
 authors = "Štefankovič, Vigoda"
 year = "2007"
 title = "Pitfalls of Heterogeneous Processes for Phylogenetic Reconstruction"
@@ -231,9 +717,33 @@ root = "Stefankovic2007Pitfalls"
 status = "todo"
 
 [[paper]]
+id = "kolaczkowski2009"
+family = 2
+order = 21
+authors = "Kolaczkowski, Thornton"
+year = "2009"
+title = "Long-Branch Attraction Bias and Inconsistency in Bayesian Phylogenetics"
+url = "https://doi.org/10.1371/journal.pone.0007891"
+kind = "theory"
+root = "Kolaczkowski2009"
+status = "todo"
+
+[[paper]]
+id = "fischer2010"
+family = 2
+order = 22
+authors = "Fischer, Thatte"
+year = "2010"
+title = "Revisiting an Equivalence Between Maximum Parsimony and Maximum Likelihood Methods in Phylogenetics"
+url = "https://doi.org/10.1007/s11538-009-9446-2"
+kind = "theory"
+root = "Fischer2010"
+status = "todo"
+
+[[paper]]
 id = "steel2011"
 family = 2
-order = 4
+order = 23
 authors = "Steel"
 year = "2011"
 title = "Can We Avoid \"SIN\" in the House of \"No Common Mechanism\"?"
@@ -242,14 +752,194 @@ kind = "theory"
 root = "Steel2011"
 status = "todo"
 
+[[paper]]
+id = "susko2011"
+family = 2
+order = 24
+authors = "Susko"
+year = "2011"
+title = "Large Sample Approximations of Probabilities of Correct Evolutionary Tree Estimation and Biases of Maximum Likelihood Estimation"
+url = "https://doi.org/10.2202/1544-6115.1626"
+kind = "theory"
+root = "Susko2011"
+status = "todo"
+
+[[paper]]
+id = "simmons2012"
+family = 2
+order = 25
+authors = "Simmons"
+year = "2012"
+title = "Misleading results of likelihood‐based phylogenetic analyses in the presence of missing data"
+url = "https://doi.org/10.1111/j.1096-0031.2011.00375.x"
+kind = "theory"
+root = "Simmons2012"
+status = "todo"
+
+[[paper]]
+id = "doerr2012"
+family = 2
+order = 26
+authors = "Doerr et al."
+year = "2012"
+title = "Stochastic errors vs. modeling errors in distance based phylogenetic reconstructions"
+url = "https://doi.org/10.1186/1748-7188-7-22"
+kind = "theory"
+root = "Doerr2012"
+status = "todo"
+
+[[paper]]
+id = "steel2013-consistency"
+family = 2
+order = 27
+authors = "Steel"
+year = "2013"
+title = "Consistency of Bayesian inference of resolved phylogenetic trees"
+url = "https://doi.org/10.1016/j.jtbi.2013.08.012"
+kind = "theory"
+root = "Steel2013Consistency"
+status = "todo"
+
+[[paper]]
+id = "roychoudhury2014"
+family = 2
+order = 28
+authors = "Roychoudhury"
+year = "2014"
+title = "Consistency of the Maximum Likelihood Estimator of Evolutionary Tree"
+url = "https://arxiv.org/abs/1405.0760"
+kind = "theory"
+root = "Roychoudhury2014"
+status = "todo"
+
+[[paper]]
+id = "scotland2015"
+family = 2
+order = 29
+authors = "Scotland, Steel"
+year = "2015"
+title = "Circumstances in Which Parsimony but not Compatibility will be Provably Misleading"
+url = "https://doi.org/10.1093/sysbio/syv008"
+kind = "theory"
+root = "Scotland2015"
+status = "todo"
+
+[[paper]]
+id = "roychoudhury2015"
+family = 2
+order = 30
+authors = "RoyChoudhury, Willis, Bunge"
+year = "2015"
+title = "Consistency of a phylogenetic tree maximum likelihood estimator"
+url = "https://doi.org/10.1016/j.jspi.2015.01.001"
+kind = "theory"
+root = "Roychoudhury2015"
+status = "todo"
+
+[[paper]]
+id = "dinh2016"
+family = 2
+order = 31
+authors = "Dinh et al."
+year = "2016"
+title = "Consistency and convergence rate of phylogenetic inference via regularization"
+url = "https://doi.org/10.1214/17-aos1592"
+kind = "theory"
+root = "Dinh2016"
+status = "todo"
+
+[[paper]]
+id = "brower2017"
+family = 2
+order = 32
+authors = "Brower"
+year = "2017"
+title = "Statistical consistency and phylogenetic inference: a brief review"
+url = "https://doi.org/10.1111/cla.12216"
+kind = "theory"
+root = "Brower2017"
+status = "todo"
+
+[[paper]]
+id = "xia2018"
+family = 2
+order = 33
+authors = "Xia"
+year = "2018"
+title = "Starless bias and parameter-estimation bias in the likelihood-based phylogenetic method"
+url = "https://doi.org/10.3934/genet.2018.4.212"
+kind = "theory"
+root = "Xia2018"
+status = "todo"
+
+[[paper]]
+id = "shaw2019"
+family = 2
+order = 34
+authors = "Shaw, Dinh, Matsen"
+year = "2019"
+title = "Joint Maximum Likelihood of Phylogeny and Ancestral States Is Not Consistent"
+url = "https://doi.org/10.1093/molbev/msz128"
+kind = "theory"
+root = "Shaw2019"
+status = "todo"
+
+[[paper]]
+id = "kirichenko2025"
+family = 2
+order = 35
+authors = "Kirichenko, Kelly, Koskela"
+year = "2025"
+title = "Asymptotic Guarantees for Bayesian Phylogenetic Tree Reconstruction"
+url = "https://doi.org/10.1080/01621459.2025.2485359"
+kind = "theory"
+root = "Kirichenko2025"
+status = "todo"
+
+[[paper]]
+id = "ferretti2026"
+family = 2
+order = 36
+authors = "Ferretti et al."
+year = "2026"
+title = "Biased Estimates of Phylogenetic Branch Lengths Resulting from the Discretised Gamma Model of Site Rate Heterogeneity"
+url = "https://doi.org/10.1093/sysbio/syag037"
+kind = "theory"
+root = "Ferretti2026"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 3. Gene-tree discordance and limits of species-tree inference
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "takahata1989"
+id = "hudson1983"
 family = 3
 order = 1
+authors = "Hudson"
+year = "1983"
+title = "Properties of a neutral allele model with intragenic recombination"
+url = "https://doi.org/10.1016/0040-5809(83)90013-8"
+kind = "theory"
+root = "Hudson1983"
+status = "todo"
+
+[[paper]]
+id = "pamilo1988"
+family = 3
+order = 2
+authors = "Pamilo, Nei"
+year = "1988"
+title = "Relationships between gene trees and species trees"
+url = "https://doi.org/10.1093/oxfordjournals.molbev.a040517"
+kind = "theory"
+root = "Pamilo1988"
+status = "todo"
+
+[[paper]]
+id = "takahata1989"
+family = 3
+order = 3
 authors = "Takahata"
 year = "1989"
 title = "Gene Genealogy in Three Related Populations: Consistency Probability Between Gene and Population Trees"
@@ -259,9 +949,72 @@ root = "Takahata1989"
 status = "todo"
 
 [[paper]]
+id = "simonsen1997"
+family = 3
+order = 4
+authors = "Simonsen, Churchill"
+year = "1997"
+title = "A Markov Chain Model of Coalescence with Recombination"
+url = "https://doi.org/10.1006/tpbi.1997.1307"
+kind = "theory"
+root = "Simonsen1997"
+status = "todo"
+
+[[paper]]
+id = "griffiths1997"
+family = 3
+order = 5
+authors = "Griffiths, Marjoram"
+year = "1997"
+title = "An Ancestral Recombination Graph"
+url = "https://doi.org/10.1007/978-1-4757-2609-1_16"
+kind = "theory"
+root = "Griffiths1997"
+status = "todo"
+
+[[paper]]
+id = "maddison1997"
+family = 3
+order = 6
+authors = "Maddison"
+year = "1997"
+title = "Gene Trees in Species Trees"
+url = "https://doi.org/10.1093/sysbio/46.3.523"
+kind = "theory"
+root = "Maddison1997"
+status = "todo"
+
+[[paper]]
+id = "rosenberg2002"
+family = 3
+order = 7
+authors = "Rosenberg"
+year = "2002"
+title = "The probability of topological concordance of gene trees and species trees."
+url = "https://doi.org/10.1006/tpbi.2001.1568"
+kind = "theory"
+root = "Rosenberg2002"
+status = "todo"
+
+[[paper]]
+id = "degnan2005"
+family = 3
+order = 8
+authors = "Degnan, Salter"
+year = "2005"
+title = "Gene Tree Distributions Under the Coalescent Process"
+url = "https://doi.org/10.1111/j.0014-3820.2005.tb00891.x"
+kind = "theory+algorithm"
+root = "Degnan2005"
+status = "partial"
+covered_by = [
+  { repo = "lean4-phylogenetics", what = "the form of their formula: the probability of a gene tree is a sum over coalescent histories of products of the `g_ij`, with positive rational coefficients, in the form of Allman, Degnan, Rhodes 2011, Section 3; their coefficients are not computed (Phylogenetics/MSC/History.lean)" },
+]
+
+[[paper]]
 id = "degnan2006"
 family = 3
-order = 2
+order = 9
 authors = "Degnan, Rosenberg"
 year = "2006"
 title = "Discordance of Species Trees with Their Most Likely Gene Trees"
@@ -271,9 +1024,21 @@ root = "Degnan2006"
 status = "todo"
 
 [[paper]]
+id = "slatkin2006"
+family = 3
+order = 10
+authors = "Slatkin, Pollack"
+year = "2006"
+title = "The Concordance of Gene Trees and Species Trees at Two Linked Loci"
+url = "https://doi.org/10.1534/genetics.105.049593"
+kind = "theory"
+root = "Slatkin2006"
+status = "todo"
+
+[[paper]]
 id = "kubatko2007"
 family = 3
-order = 3
+order = 11
 authors = "Kubatko, Degnan"
 year = "2007"
 title = "Inconsistency of Phylogenetic Estimates from Concatenated Data Under Coalescence"
@@ -283,9 +1048,110 @@ root = "Kubatko2007"
 status = "todo"
 
 [[paper]]
+id = "rosenberg2008"
+family = 3
+order = 12
+authors = "Rosenberg, Tao"
+year = "2008"
+title = "Discordance of Species Trees with Their Most Likely Gene Trees: The Case of Five Taxa"
+url = "https://doi.org/10.1080/10635150801905535"
+kind = "theory"
+root = "Rosenberg2008"
+status = "todo"
+
+[[paper]]
+id = "degnan2009-gene"
+family = 3
+order = 13
+authors = "Degnan, Rosenberg"
+year = "2009"
+title = "Gene tree discordance, phylogenetic inference and the multispecies coalescent"
+url = "https://doi.org/10.1016/j.tree.2009.01.009"
+kind = "theory"
+root = "Degnan2009Gene"
+status = "todo"
+
+[[paper]]
+id = "mccormack2009"
+family = 3
+order = 14
+authors = "McCormack, Huang, Knowles"
+year = "2009"
+title = "Maximum Likelihood Estimates of Species Trees: How Accuracy of Phylogenetic Inference Depends upon the Divergence History and Sampling Design"
+url = "https://doi.org/10.1093/sysbio/syp045"
+kind = "theory"
+root = "Mccormack2009"
+status = "todo"
+
+[[paper]]
+id = "rosenberg2010"
+family = 3
+order = 15
+authors = "Rosenberg, Degnan"
+year = "2010"
+title = "Coalescent histories for discordant gene trees and species trees"
+url = "https://doi.org/10.1016/j.tpb.2009.12.004"
+kind = "theory"
+root = "Rosenberg2010"
+status = "todo"
+
+[[paper]]
+id = "allman2011"
+family = 3
+order = 16
+authors = "Allman, Degnan, Rhodes"
+year = "2011"
+title = "Identifying the Rooted Species Tree from the Distribution of Unrooted Gene Trees Under the Coalescent"
+url = "https://doi.org/10.1007/s00285-010-0355-7"
+kind = "theory"
+root = "Allman2011"
+repo = "lean4-allman2011"
+status = "formalized"
+commit = "d4ada2c6cbbb5b8629eb9740dc5d5a9984a06a78"
+covered_by = [
+  { repo = "lean4-phylogenetics", what = "its general parts: Kingman's coalescent with the probabilities `g_ij` and Tavaré's formula, the multispecies coalescent, coalescent histories and the polynomiality of gene tree probabilities (Section 3), and the determination of an unrooted tree by its quartets (Phylogenetics/Coalescent/, Phylogenetics/MSC/, Phylogenetics/Hierarchy/Quartets.lean)" },
+]
+
+[[paper]]
+id = "kreidl2011-expected"
+family = 3
+order = 17
+authors = "Kreidl"
+year = "2011"
+title = "Note on expected internode distances for gene trees in species trees"
+url = "https://arxiv.org/abs/1108.5154"
+kind = "theory"
+root = "Kreidl2011Expected"
+status = "todo"
+
+[[paper]]
+id = "sebastien2012"
+family = 3
+order = 18
+authors = "Sebastien"
+year = "2012"
+title = "AN ANALYTICAL COMPARISON OF MULTILOCUS METHODS UNDER THE MULTISPECIES COALESCENT: THE THREE-TAXON CASE"
+url = "https://doi.org/10.1142/9789814447973_0029"
+kind = "theory"
+root = "Sebastien2012"
+status = "todo"
+
+[[paper]]
+id = "heled2012"
+family = 3
+order = 19
+authors = "Heled"
+year = "2012"
+title = "Sequence diversity under the multispecies coalescent with Yule process and constant population size"
+url = "https://doi.org/10.1016/j.tpb.2011.12.007"
+kind = "theory"
+root = "Heled2012"
+status = "todo"
+
+[[paper]]
 id = "degnan2013"
 family = 3
-order = 4
+order = 20
 authors = "Degnan"
 year = "2013"
 title = "Anomalous Unrooted Gene Trees"
@@ -295,9 +1161,69 @@ root = "Degnan2013"
 status = "todo"
 
 [[paper]]
+id = "rosenberg2013"
+family = 3
+order = 21
+authors = "Rosenberg"
+year = "2013"
+title = "Discordance of Species Trees with Their Most Likely Gene Trees: A Unifying Principle"
+url = "https://doi.org/10.1093/molbev/mst160"
+kind = "theory"
+root = "Rosenberg2013"
+status = "todo"
+
+[[paper]]
+id = "disanto2014"
+family = 3
+order = 22
+authors = "Disanto, Rosenberg"
+year = "2014"
+title = "On the number of ranked species trees producing anomalous ranked gene trees"
+url = "https://arxiv.org/abs/1407.2976"
+kind = "theory"
+root = "Disanto2014"
+status = "todo"
+
+[[paper]]
+id = "jewett2014"
+family = 3
+order = 23
+authors = "Jewett, Rosenberg"
+year = "2014"
+title = "Theory and applications of a deterministic approximation to the coalescent model"
+url = "https://doi.org/10.1016/j.tpb.2013.12.007"
+kind = "theory+algorithm"
+root = "Jewett2014"
+status = "todo"
+
+[[paper]]
+id = "disanto2015-asymptotic"
+family = 3
+order = 24
+authors = "Disanto, Rosenberg"
+year = "2015"
+title = "Asymptotic properties of the number of matching coalescent histories for caterpillar-like families of species trees"
+url = "https://arxiv.org/abs/1503.05791"
+kind = "theory"
+root = "Disanto2015Asymptotic"
+status = "todo"
+
+[[paper]]
+id = "disanto2015-coalescent"
+family = 3
+order = 25
+authors = "Disanto, Rosenberg"
+year = "2015"
+title = "Coalescent histories for lodgepole species trees"
+url = "https://arxiv.org/abs/1503.03560"
+kind = "theory"
+root = "Disanto2015Coalescent"
+status = "todo"
+
+[[paper]]
 id = "roch2015"
 family = 3
-order = 5
+order = 26
 authors = "Roch, Steel"
 year = "2015"
 title = "Likelihood-Based Tree Reconstruction on a Concatenation of Aligned Sequence Data Sets Can Be Statistically Inconsistent"
@@ -307,9 +1233,81 @@ root = "Roch2015"
 status = "todo"
 
 [[paper]]
+id = "roch2015-robustness"
+family = 3
+order = 27
+authors = "Roch, Warnow"
+year = "2015"
+title = "On the Robustness to Gene Tree Estimation Error (or lack thereof) of Coalescent-Based Species Tree Methods"
+url = "https://doi.org/10.1093/sysbio/syv016"
+kind = "theory"
+root = "Roch2015Robustness"
+status = "todo"
+
+[[paper]]
+id = "degnan2015"
+family = 3
+order = 28
+authors = "Degnan, Rhodes"
+year = "2015"
+title = "There are no caterpillars in a wicked forest"
+url = "https://doi.org/10.1016/j.tpb.2015.08.007"
+kind = "theory"
+root = "Degnan2015"
+status = "todo"
+
+[[paper]]
+id = "degiorgio2016"
+family = 3
+order = 29
+authors = "DeGiorgio, Rosenberg"
+year = "2016"
+title = "Consistency and inconsistency of consensus methods for inferring species trees from gene trees in the presence of ancestral population structure"
+url = "https://doi.org/10.1016/j.tpb.2016.02.002"
+kind = "theory"
+root = "Degiorgio2016"
+status = "todo"
+
+[[paper]]
+id = "zhu2016-displayed"
+family = 3
+order = 30
+authors = "Zhu, Degnan"
+year = "2016"
+title = "Displayed Trees Do Not Determine Distinguishability Under the Network Multispecies Coalescent"
+url = "https://doi.org/10.1093/sysbio/syw097"
+kind = "theory"
+root = "Zhu2016Displayed"
+status = "todo"
+
+[[paper]]
+id = "tian2016"
+family = 3
+order = 31
+authors = "Tian, Kubatko"
+year = "2016"
+title = "Distribution of coalescent histories under the coalescent model with gene flow"
+url = "https://doi.org/10.1016/j.ympev.2016.08.024"
+kind = "theory"
+root = "Tian2016"
+status = "todo"
+
+[[paper]]
+id = "disanto2016"
+family = 3
+order = 32
+authors = "Disanto, Rosenberg"
+year = "2016"
+title = "Enumeration of ancestral configurations for matching gene trees and species trees"
+url = "https://arxiv.org/abs/1610.07549"
+kind = "theory"
+root = "Disanto2016"
+status = "todo"
+
+[[paper]]
 id = "solislemus2016"
 family = 3
-order = 6
+order = 33
 authors = "Solís-Lemus, Yang, Ané"
 year = "2016"
 title = "Inconsistency of Species Tree Methods Under Gene Flow"
@@ -319,9 +1317,117 @@ root = "SolisLemus2016"
 status = "todo"
 
 [[paper]]
+id = "mehta2016"
+family = 3
+order = 34
+authors = "Mehta, Bryant, Rosenberg"
+year = "2016"
+title = "The probability of monophyly of a sample of gene lineages on a species tree"
+url = "https://doi.org/10.1073/pnas.1601074113"
+kind = "theory"
+root = "Mehta2016"
+status = "todo"
+
+[[paper]]
+id = "mossel2017"
+family = 3
+order = 35
+authors = "Mossel, Roch"
+year = "2017"
+title = "Distance-based species tree estimation under the coalescent: Information-theoretic trade-off between number of loci and sequence length"
+url = "https://doi.org/10.1214/16-aap1273"
+kind = "theory"
+root = "Mossel2017"
+status = "todo"
+
+[[paper]]
+id = "tian2017-expected"
+family = 3
+order = 36
+authors = "Tian, Kubatko"
+year = "2017"
+title = "Expected pairwise congruence among gene trees under the coalescent model"
+url = "https://doi.org/10.1016/j.ympev.2016.09.023"
+kind = "theory"
+root = "Tian2017Expected"
+status = "todo"
+
+[[paper]]
+id = "mikheev2017"
+family = 3
+order = 37
+authors = "Mikheev, Miheev"
+year = "2017"
+title = "Species Trees Forcing Parsimony to Fail"
+url = "https://arxiv.org/abs/1703.05810"
+kind = "theory"
+root = "Mikheev2017"
+status = "todo"
+
+[[paper]]
+id = "nute2017"
+family = 3
+order = 38
+authors = "Nute, Chou"
+year = "2017"
+title = "Statistical Consistency of Coalescent-Based Species Tree Methods Under Models of Missing Data"
+url = "https://doi.org/10.1007/978-3-319-67979-2_15"
+kind = "theory"
+root = "Nute2017"
+status = "todo"
+
+[[paper]]
+id = "platt2017"
+family = 3
+order = 39
+authors = "Platt"
+year = "2017"
+title = "Time-conditional properties of branches in coalescent gene trees"
+url = "https://doi.org/10.1101/189209"
+kind = "theory"
+root = "Platt2017"
+status = "todo"
+
+[[paper]]
+id = "roch2018"
+family = 3
+order = 40
+authors = "Roch"
+year = "2018"
+title = "On the variance of internode distance under the multispecies coalescent"
+url = "https://arxiv.org/abs/1812.08357"
+kind = "theory"
+root = "Roch2018"
+status = "todo"
+
+[[paper]]
+id = "guerrero2018"
+family = 3
+order = 41
+authors = "Guerrero, Hahn"
+year = "2018"
+title = "Quantifying the risk of hemiplasy in phylogenetic inference"
+url = "https://doi.org/10.1073/pnas.1811268115"
+kind = "theory+algorithm"
+root = "Guerrero2018"
+status = "todo"
+
+[[paper]]
+id = "long2018"
+family = 3
+order = 42
+authors = "Long, Kubatko"
+year = "2018"
+title = "The Effect of Gene Flow on Coalescent-based Species-Tree Inference"
+url = "https://doi.org/10.1093/sysbio/syy020"
+kind = "theory"
+root = "Long2018"
+status = "todo"
+
+[[paper]]
 id = "nute2018"
 family = 3
-order = 7
+order = 43
 authors = "Nute et al."
 year = "2018"
 title = "The Performance of Coalescent-Based Species Tree Estimation Methods Under Models of Missing Data"
@@ -331,15 +1437,354 @@ root = "Nute2018"
 status = "todo"
 
 [[paper]]
+id = "disanto2019-enumeration"
+family = 3
+order = 44
+authors = "Disanto, Rosenberg"
+year = "2019"
+title = "Enumeration of compact coalescent histories for matching gene trees and species trees"
+url = "https://doi.org/10.1007/s00285-018-1271-5"
+kind = "theory"
+root = "Disanto2019Enumeration"
+status = "todo"
+
+[[paper]]
+id = "disanto2019-local"
+family = 3
+order = 45
+authors = "Disanto, Munarini"
+year = "2019"
+title = "Local height in weighted Dyck models of random walks and the variability of the number of coalescent histories for caterpillar-shaped gene trees and species trees"
+url = "https://doi.org/10.1007/s42452-019-0564-7"
+kind = "theory"
+root = "Disanto2019Local"
+status = "todo"
+
+[[paper]]
 id = "roch2019"
 family = 3
-order = 8
+order = 46
 authors = "Roch, Nute, Warnow"
 year = "2019"
 title = "Long-Branch Attraction in Species Tree Estimation: Inconsistency of Partitioned Likelihood and Topology-Based Summary Methods"
 url = "https://doi.org/10.1093/sysbio/syy061"
 kind = "theory"
 root = "Roch2019"
+status = "todo"
+
+[[paper]]
+id = "allman2020"
+family = 3
+order = 47
+authors = "Allman, Mitchell, Rhodes"
+year = "2020"
+title = "Gene tree discord, simplex plots, and statistical tests under the coalescent"
+url = "https://doi.org/10.1101/2020.02.13.948083"
+kind = "theory+algorithm"
+root = "Allman2020"
+status = "todo"
+
+[[paper]]
+id = "kim2020-probabilities"
+family = 3
+order = 48
+authors = "Kim, Rosenberg, Degnan"
+year = "2020"
+title = "Probabilities of Unranked and Ranked Anomaly Zones under Birth–Death Models"
+url = "https://doi.org/10.1093/molbev/msz305"
+kind = "theory"
+root = "Kim2020Probabilities"
+status = "todo"
+
+[[paper]]
+id = "himwich2020"
+family = 3
+order = 49
+authors = "Himwich, Rosenberg"
+year = "2020"
+title = "Roadblocked monotonic paths and the enumeration of coalescent histories for non-matching caterpillar gene trees and species trees"
+url = "https://doi.org/10.1016/j.aam.2019.101939"
+kind = "theory"
+root = "Himwich2020"
+status = "todo"
+
+[[paper]]
+id = "disanto2020"
+family = 3
+order = 50
+authors = "Disanto et al."
+year = "2020"
+title = "The distributions under two species-tree models of the number of root ancestral configurations for matching gene trees and species trees"
+url = "https://arxiv.org/abs/2006.09106"
+kind = "theory"
+root = "Disanto2020"
+status = "todo"
+
+[[paper]]
+id = "lappo2021"
+family = 3
+order = 51
+authors = "Lappo, Rosenberg"
+year = "2021"
+title = "A lattice structure for ancestral configurations arising from the relationship between gene trees and species trees"
+url = "https://doi.org/10.1016/j.dam.2023.09.033"
+kind = "theory"
+root = "Lappo2021"
+status = "todo"
+
+[[paper]]
+id = "truszkowski2021"
+family = 3
+order = 52
+authors = "Truszkowski, Scornavacca, Pardi"
+year = "2021"
+title = "Computing the probability of gene trees concordant with the species tree in the multispecies coalescent"
+url = "https://doi.org/10.1016/j.tpb.2020.12.002"
+kind = "theory+algorithm"
+root = "Truszkowski2021"
+status = "todo"
+
+[[paper]]
+id = "alimpiev2021"
+family = 3
+order = 53
+authors = "Alimpiev, Rosenberg"
+year = "2021"
+title = "Enumeration of coalescent histories for caterpillar species trees and p-pseudocaterpillar gene trees"
+url = "https://doi.org/10.1016/j.aam.2021.102265"
+kind = "theory"
+root = "Alimpiev2021"
+status = "todo"
+
+[[paper]]
+id = "jiao2021"
+family = 3
+order = 54
+authors = "Jiao, Flouri, Yang"
+year = "2021"
+title = "Multispecies coalescent and its applications to infer species phylogenies and cross-species gene flow"
+url = "https://doi.org/10.1093/nsr/nwab127"
+kind = "theory"
+root = "Jiao2021"
+status = "todo"
+
+[[paper]]
+id = "mirarab2021"
+family = 3
+order = 55
+authors = "Mirarab, Nakhleh, Warnow"
+year = "2021"
+title = "Multispecies Coalescent: Theory and Applications in Phylogenetics"
+url = "https://doi.org/10.1146/annurev-ecolsys-012121-095340"
+kind = "theory"
+root = "Mirarab2021"
+status = "todo"
+
+[[paper]]
+id = "hill2021"
+family = 3
+order = 56
+authors = "Hill, Roch"
+year = "2021"
+title = "On the Effect of Intralocus Recombination on Triplet-Based Species Tree Estimation"
+url = "https://doi.org/10.1101/2021.11.06.467557"
+kind = "theory"
+root = "Hill2021"
+status = "todo"
+
+[[paper]]
+id = "alanzi2021"
+family = 3
+order = 57
+authors = "Alanzi, Degnan"
+year = "2021"
+title = "Statistical inconsistency of the unrooted minimize deep coalescence criterion"
+url = "https://doi.org/10.1371/journal.pone.0251107"
+kind = "theory"
+root = "Alanzi2021"
+status = "todo"
+
+[[paper]]
+id = "dasarathy2022"
+family = 3
+order = 58
+authors = "Dasarathy et al."
+year = "2022"
+title = "A stochastic Farris transform for genetic data under the multispecies coalescent with applications to data requirements"
+url = "https://doi.org/10.1007/s00285-022-01731-5"
+kind = "theory+algorithm"
+root = "Dasarathy2022"
+status = "todo"
+
+[[paper]]
+id = "hill2022-inconsistency"
+family = 3
+order = 59
+authors = "Hill, Roch"
+year = "2022"
+title = "Inconsistency of Triplet-Based and Quartet-Based Species Tree Estimation under Intralocus Recombination"
+url = "https://doi.org/10.1089/cmb.2022.0265"
+kind = "theory"
+root = "Hill2022Inconsistency"
+status = "todo"
+
+[[paper]]
+id = "sivaraman2022"
+family = 3
+order = 60
+authors = "Sivaraman, Sengothai"
+year = "2022"
+title = "Mathematics of coalescent gene trees"
+url = "https://doi.org/10.53730/ijhs.v6ns1.6146"
+kind = "theory"
+root = "Sivaraman2022"
+status = "todo"
+
+[[paper]]
+id = "richards2022-site"
+family = 3
+order = 61
+authors = "Richards, Kubatko"
+year = "2022"
+title = "Site pattern probabilities under the multispecies coalescent and a relaxed molecular clock: Theory and applications"
+url = "https://doi.org/10.1016/j.jtbi.2022.111078"
+kind = "theory"
+root = "Richards2022Site"
+status = "todo"
+
+[[paper]]
+id = "legried2023"
+family = 3
+order = 62
+authors = "Legried"
+year = "2023"
+title = "Anomaly zones for uniformly sampled gene trees under the gene duplication and loss model"
+url = "https://arxiv.org/abs/2309.01663"
+kind = "theory"
+root = "Legried2023"
+status = "todo"
+
+[[paper]]
+id = "liu2023-short"
+family = 3
+order = 63
+authors = "Liu et al."
+year = "2023"
+title = "Short branch attraction in phylogenomic inference under the multispecies coalescent"
+url = "https://doi.org/10.3389/fevo.2023.1134764"
+kind = "theory"
+root = "Liu2023Short"
+status = "todo"
+
+[[paper]]
+id = "disanto2023"
+family = 3
+order = 64
+authors = "Disanto et al."
+year = "2023"
+title = "The distributions under two species-tree models of the total number of ancestral configurations for matching gene trees and species trees"
+url = "https://arxiv.org/abs/2305.04192"
+kind = "theory"
+root = "Disanto2023"
+status = "todo"
+
+[[paper]]
+id = "ane2024"
+family = 3
+order = 65
+authors = "Ané et al."
+year = "2024"
+title = "Anomalous networks under the multispecies coalescent: theory and prevalence"
+url = "https://doi.org/10.1007/s00285-024-02050-7"
+kind = "theory"
+root = "Ane2024"
+status = "todo"
+
+[[paper]]
+id = "aliatimis2025"
+family = 3
+order = 66
+authors = "Aliatimis et al."
+year = "2025"
+title = "Covariance Decomposition for Distance Based Species Tree Estimation"
+url = "https://arxiv.org/abs/2506.16425"
+kind = "theory"
+root = "Aliatimis2025"
+status = "todo"
+
+[[paper]]
+id = "hill2025"
+family = 3
+order = 67
+authors = "Hill, Roch"
+year = "2025"
+title = "Lower Bounds on the Sample Complexity of Species Tree Estimation when Substitution Rates Vary Across Loci"
+url = "https://doi.org/10.1007/s11538-025-01533-y"
+kind = "theory"
+root = "Hill2025"
+status = "todo"
+
+[[paper]]
+id = "dinh2025"
+family = 3
+order = 68
+authors = "Dinh, Baños"
+year = "2025"
+title = "Misspecification Strikes: ASTRAL Can Mislead in the Presence of Hybridization, Even for Nonanomalous Scenarios"
+url = "https://doi.org/10.1093/molbev/msaf049"
+kind = "theory"
+root = "Dinh2025"
+status = "partial"
+covered_by = [
+  { repo = "lean4-tob-qmc", what = "Theorem 1 and Corollary 2, on the 5-cycle of Figure 1(d) rooted on a hybrid edge (TobQmc/External/DinhBanos2025/)" },
+]
+
+[[paper]]
+id = "mcnulty2026"
+family = 3
+order = 69
+authors = "McNulty"
+year = "2026"
+title = "An Improved Bipartition Cover Bound for the Multispecies Coalescent Model"
+url = "https://arxiv.org/abs/2604.09509"
+kind = "theory"
+root = "Mcnulty2026"
+status = "todo"
+
+[[paper]]
+id = "marsot2026"
+family = 3
+order = 70
+authors = "Marsot, Boussau, de Vienne"
+year = "2026"
+title = "Horizontal transfers can reveal ghost birth events and complete species trees"
+url = "https://doi.org/10.64898/2026.10.12.758438"
+kind = "theory"
+root = "Marsot2026"
+status = "todo"
+
+[[paper]]
+id = "wicked-forests"
+family = 3
+order = 71
+authors = "random-notes contributors"
+year = "2026"
+title = "How large can a wicked forest be? Sharp growth for rooted and unrooted observations, finite extrema, and species-tree recovery"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/wicked-forests/paper.tex"
+kind = "theory"
+root = "WickedForests"
+status = "todo"
+
+[[paper]]
+id = "he2026"
+family = 3
+order = 72
+authors = "He, Scornavacca, Chan"
+year = "2026"
+title = "The effect of gene tree dependence on summary methods for species tree inference"
+url = "https://doi.org/10.24072/pcjournal.694"
+kind = "theory+algorithm"
+root = "He2026"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -361,9 +1806,82 @@ builds_on = ["thorne1991"]
 note = "With Fan, Legried, Roch 2020 (fan2020): the identifiability of the TKF91 model and the consistent estimation of distances from ever longer sequences are different properties."
 
 [[paper]]
-id = "fan2020"
+id = "denton2012"
 family = 4
 order = 2
+authors = "Denton, Wheeler"
+year = "2012"
+title = "Indel information eliminates trivial sequence alignment in maximum likelihood phylogenetic analysis"
+url = "https://doi.org/10.1111/j.1096-0031.2012.00402.x"
+kind = "theory"
+root = "Denton2012"
+status = "todo"
+
+[[paper]]
+id = "warnow2012"
+family = 4
+order = 3
+authors = "Warnow"
+year = "2012"
+title = "Standard Maximum Likelihood Analyses of Alignments with Gaps Can Be Statistically Inconsistent"
+url = "https://doi.org/10.1371/currents.RRN1308"
+kind = "theory"
+root = "Warnow2012"
+status = "todo"
+note = "Even with the true alignment, maximum likelihood that treats gaps as missing data need not estimate the tree consistently."
+
+[[paper]]
+id = "daskalakis2013"
+family = 4
+order = 4
+authors = "Daskalakis, Roch"
+year = "2013"
+title = "Alignment-free phylogenetic reconstruction: Sample complexity via a branching process analysis"
+url = "https://doi.org/10.1214/12-aap852"
+kind = "theory"
+root = "Daskalakis2013"
+status = "todo"
+
+[[paper]]
+id = "hossain2015"
+family = 4
+order = 5
+authors = "Hossain et al."
+year = "2015"
+title = "Evidence of Statistical Inconsistency of Phylogenetic Methods in the Presence of Multiple Sequence Alignment Uncertainty"
+url = "https://doi.org/10.1093/gbe/evv127"
+kind = "theory"
+root = "Hossain2015"
+status = "todo"
+
+[[paper]]
+id = "truszkowski2015"
+family = 4
+order = 6
+authors = "Truszkowski, Goldman"
+year = "2015"
+title = "Maximum Likelihood Phylogenetic Inference is Consistent on Multiple Sequence Alignments, with or without Gaps"
+url = "https://doi.org/10.1093/sysbio/syv089"
+kind = "theory"
+root = "Truszkowski2015"
+status = "todo"
+
+[[paper]]
+id = "ganesh2019"
+family = 4
+order = 7
+authors = "Ganesh, Zhang"
+year = "2019"
+title = "Optimal sequence length requirements for phylogenetic tree reconstruction with indels"
+url = "https://doi.org/10.1145/3313276.3316345"
+kind = "theory"
+root = "Ganesh2019"
+status = "todo"
+
+[[paper]]
+id = "fan2020"
+family = 4
+order = 8
 authors = "Fan, Legried, Roch"
 year = "2020"
 title = "Impossibility of Consistent Distance Estimation from Sequence Lengths Under the TKF91 Model"
@@ -374,14 +1892,50 @@ status = "todo"
 builds_on = ["thorne1991"]
 note = "With Thatte 2006 (thatte2006): the identifiability of the TKF91 model and the consistent estimation of distances from ever longer sequences are different properties."
 
+[[paper]]
+id = "fan2020-statistically"
+family = 4
+order = 9
+authors = "Fan, Roch"
+year = "2020"
+title = "Statistically consistent and computationally efficient inference of ancestral DNA sequences in the TKF91 model under dense taxon sampling."
+url = "https://doi.org/10.1007/s11538-020-00693-3"
+kind = "theory+algorithm"
+root = "Fan2020Statistically"
+status = "todo"
+
+[[paper]]
+id = "xue2026"
+family = 4
+order = 10
+authors = "Xue, Legried, Fan"
+year = "2026"
+title = "Joint Identifiability of Ancestral Sequence, Phylogeny, and Mutation Rates Under an Indel Model"
+url = "https://doi.org/10.1177/15578666261504447"
+kind = "theory+algorithm"
+root = "Xue2026"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 5. Asymptotic inference near singularities and boundaries
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "mitchell2019"
+id = "steel2007-bayesian"
 family = 5
 order = 1
+authors = "Steel, Matsen"
+year = "2007"
+title = "The Bayesian \"Star Paradox\" Persists for Long Finite Sequences"
+url = "https://doi.org/10.1093/molbev/msm028"
+kind = "theory"
+root = "Steel2007Bayesian"
+status = "todo"
+
+[[paper]]
+id = "mitchell2019"
+family = 5
+order = 2
 authors = "Mitchell, Allman, Rhodes"
 year = "2019"
 title = "Hypothesis Testing Near Singularities and Boundaries"
@@ -392,3 +1946,370 @@ status = "partial"
 covered_by = [
   { repo = "lean4-phylo-network", what = "Theorem 3.1 for the trinomial cut model, and Propositions 4.1, 4.2, 5.1 and 5.2: the limit laws and the densities of the T3 and T1 statistics (PhyloNetwork/External/MitchellAllmanRhodes2019/)" },
 ]
+
+[[paper]]
+id = "jaffe2026"
+family = 5
+order = 3
+authors = "Jaffe"
+year = "2026"
+title = "Phylogenetic Inference and the Stickiness of Fr\\'echet Means, via Precise Asymptotics of an Embedded Random Walk"
+url = "https://arxiv.org/abs/2609.24816"
+kind = "theory"
+root = "Jaffe2026"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 6. Random phylogenies
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "yule1925"
+family = 6
+order = 1
+authors = "Yule"
+year = "1925"
+title = "A Mathematical Theory of Evolution, Based on the Conclusions of Dr. J. C. Willis, F.R.S."
+url = "https://doi.org/10.1098/rstb.1925.0002"
+kind = "theory"
+root = "Yule1925"
+status = "todo"
+
+[[paper]]
+id = "ewens1972"
+family = 6
+order = 2
+authors = "Ewens"
+year = "1972"
+title = "The sampling theory of selectively neutral alleles"
+url = "https://doi.org/10.1016/0040-5809(72)90035-4"
+kind = "theory"
+root = "Ewens1972"
+status = "todo"
+
+[[paper]]
+id = "watterson1975"
+family = 6
+order = 3
+authors = "Watterson"
+year = "1975"
+title = "On the number of segregating sites in genetical models without recombination"
+url = "https://doi.org/10.1016/0040-5809(75)90020-9"
+kind = "theory"
+root = "Watterson1975"
+status = "todo"
+
+[[paper]]
+id = "kingman1982"
+family = 6
+order = 4
+authors = "Kingman"
+year = "1982"
+title = "The Coalescent"
+url = "https://doi.org/10.1016/0304-4149(82)90011-4"
+kind = "theory"
+root = "Kingman1982"
+status = "partial"
+covered_by = [
+  { repo = "lean4-phylogenetics", what = "Kingman's coalescent on forests as a continuous-time Markov chain, its consistency under restriction to fewer lineages, and its factorization into the pure death process of the number of lineages and the jump chain of uniform merges (Phylogenetics/Coalescent/)" },
+]
+
+[[paper]]
+id = "tajima1983"
+family = 6
+order = 5
+authors = "Tajima"
+year = "1983"
+title = "Evolutionary relationship of DNA sequences in finite populations"
+url = "https://doi.org/10.1093/genetics/105.2.437"
+kind = "theory"
+root = "Tajima1983"
+status = "todo"
+
+[[paper]]
+id = "tavare1984"
+family = 6
+order = 6
+authors = "Tavaré"
+year = "1984"
+title = "Line-of-descent and genealogical processes, and their applications in population genetics models"
+url = "https://doi.org/10.1016/0040-5809(84)90027-3"
+kind = "theory"
+root = "Tavare1984"
+status = "todo"
+
+[[paper]]
+id = "rogers1994"
+family = 6
+order = 7
+authors = "Rogers"
+year = "1994"
+title = "CENTRAL MOMENTS AND PROBABILITY DISTRIBUTION OF COLLESS'S COEFFICIENT OF TREE IMBALANCE"
+url = "https://doi.org/10.1111/j.1558-5646.1994.tb02230.x"
+kind = "theory"
+root = "Rogers1994"
+status = "todo"
+
+[[paper]]
+id = "aldous1996"
+family = 6
+order = 8
+authors = "Aldous"
+year = "1996"
+title = "Probability Distributions on Cladograms"
+url = "https://www.stat.berkeley.edu/~aldous/Papers/me69.pdf"
+kind = "theory"
+root = "Aldous1996"
+status = "todo"
+
+[[paper]]
+id = "mckenzie2000"
+family = 6
+order = 9
+authors = "McKenzie, Steel"
+year = "2000"
+title = "Distributions of cherries for two models of trees"
+url = "https://doi.org/10.1016/s0025-5564(99)00060-7"
+kind = "theory"
+root = "Mckenzie2000"
+status = "todo"
+
+[[paper]]
+id = "aldous2001"
+family = 6
+order = 10
+authors = "Aldous"
+year = "2001"
+title = "Stochastic models and descriptive statistics for phylogenetic trees, from Yule to today"
+url = "https://doi.org/10.1214/ss/998929474"
+kind = "theory"
+root = "Aldous2001"
+status = "todo"
+
+[[paper]]
+id = "blum2005"
+family = 6
+order = 11
+authors = "Blum, François"
+year = "2005"
+title = "On statistical tests of phylogenetic tree imbalance: The Sackin and other indices revisited"
+url = "https://doi.org/10.1016/j.mbs.2005.03.003"
+kind = "theory"
+root = "Blum2005"
+status = "todo"
+
+[[paper]]
+id = "ford2005"
+family = 6
+order = 12
+authors = "Ford"
+year = "2005"
+title = "Probabilities on Cladograms: Introduction to the Alpha Model"
+url = "https://arxiv.org/abs/math/0511246"
+kind = "theory"
+root = "Ford2005"
+status = "todo"
+
+[[paper]]
+id = "blum2006"
+family = 6
+order = 13
+authors = "Blum, François, Janson"
+year = "2006"
+title = "The mean, variance and limiting distribution of two statistics sensitive to phylogenetic tree balance"
+url = "https://doi.org/10.1214/105051606000000547"
+kind = "theory"
+root = "Blum2006"
+status = "todo"
+
+[[paper]]
+id = "haas2008"
+family = 6
+order = 14
+authors = "Haas et al."
+year = "2008"
+title = "Continuum Tree Asymptotics of Discrete Fragmentations and Applications to Phylogenetic Models"
+url = "https://doi.org/10.1214/07-AOP377"
+kind = "theory"
+root = "Haas2008"
+status = "todo"
+
+[[paper]]
+id = "steel2012"
+family = 6
+order = 15
+authors = "Steel"
+year = "2012"
+title = "Root location in random trees: a polarity property of all sampling consistent phylogenetic models except one"
+url = "https://doi.org/10.1016/j.ympev.2012.06.022"
+kind = "theory"
+root = "Steel2012"
+status = "todo"
+
+[[paper]]
+id = "lambert2013"
+family = 6
+order = 16
+authors = "Lambert, Stadler"
+year = "2013"
+title = "Birth–death models and coalescent point processes: The shape and probability of reconstructed phylogenies"
+url = "https://doi.org/10.1016/j.tpb.2013.10.002"
+kind = "theory"
+root = "Lambert2013"
+status = "todo"
+
+[[paper]]
+id = "disanto2013"
+family = 6
+order = 17
+authors = "Disanto, Wiehe"
+year = "2013"
+title = "Exact enumeration of cherries and pitchforks in ranked trees under the coalescent model"
+url = "https://doi.org/10.1016/j.mbs.2013.01.010"
+kind = "theory"
+root = "Disanto2013"
+status = "todo"
+
+[[paper]]
+id = "cardona2013"
+family = 6
+order = 18
+authors = "Cardona, Mir, Rosselló"
+year = "2013"
+title = "Exact Formulas for the Variance of Several Balance Indices Under the Yule Model"
+url = "https://doi.org/10.1007/s00285-012-0615-9"
+kind = "theory"
+root = "Cardona2013"
+status = "todo"
+
+[[paper]]
+id = "heled2014"
+family = 6
+order = 19
+authors = "Heled, Drummond"
+year = "2014"
+title = "Calibrated Birth–Death Phylogenetic Time-Tree Priors for Bayesian Inference"
+url = "https://doi.org/10.1093/sysbio/syu089"
+kind = "theory+algorithm"
+root = "Heled2014"
+status = "todo"
+
+[[paper]]
+id = "choi2020"
+family = 6
+order = 20
+authors = "Choi, Thompson, Wu"
+year = "2020"
+title = "On cherry and pitchfork distributions of random rooted and unrooted phylogenetic trees."
+url = "https://doi.org/10.1016/j.tpb.2020.02.001"
+kind = "theory"
+root = "Choi2020"
+status = "todo"
+
+[[paper]]
+id = "king2021"
+family = 6
+order = 21
+authors = "King, Rosenberg"
+year = "2021"
+title = "A simple derivation of the mean of the Sackin index of tree balance under the uniform model on rooted binary labeled trees"
+url = "https://doi.org/10.1016/j.mbs.2021.108688"
+kind = "theory"
+root = "King2021"
+status = "todo"
+
+[[paper]]
+id = "crespo2021"
+family = 6
+order = 22
+authors = "Crespo, Posada, Wiuf"
+year = "2021"
+title = "Coalescent models derived from birth–death processes"
+url = "https://doi.org/10.1016/j.tpb.2021.09.003"
+kind = "theory"
+root = "Crespo2021"
+status = "todo"
+
+[[paper]]
+id = "goh2022"
+family = 6
+order = 23
+authors = "Goh, Fuchs, Zhang"
+year = "2022"
+title = "Two results about the Sackin and Colless indices for phylogenetic trees and their shapes"
+url = "https://doi.org/10.1007/s00285-022-01831-2"
+kind = "theory"
+root = "Goh2022"
+status = "todo"
+
+[[paper]]
+id = "bienvenu2025"
+family = 6
+order = 24
+authors = "Bienvenu"
+year = "2025"
+title = "Mathematically tractable models of random phylogenetic networks: an overview of some recent developments"
+url = "https://doi.org/10.1098/rstb.2023.0301"
+kind = "theory"
+root = "Bienvenu2025"
+status = "todo"
+
+[[paper]]
+id = "fuchs2025"
+family = 6
+order = 25
+authors = "Fuchs"
+year = "2025"
+title = "Shape parameters of evolutionary trees in theoretical computer science"
+url = "https://doi.org/10.1098/rstb.2023.0304"
+kind = "theory"
+root = "Fuchs2025"
+status = "todo"
+
+[[paper]]
+id = "devroye2025"
+family = 6
+order = 26
+authors = "Devroye et al."
+year = "2025"
+title = "Tree height and the asymptotic mean of the Colijn–Plazzotta rank of unlabeled binary rooted trees"
+url = "https://doi.org/10.1007/s11538-025-01538-7"
+kind = "theory"
+root = "Devroye2025"
+status = "todo"
+
+[[paper]]
+id = "pda-colless"
+family = 6
+order = 27
+authors = "random-notes contributors"
+year = "2026"
+title = "Exact moments of the Colless index under the uniform phylogenetic tree model"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/pda-colless/paper.tex"
+kind = "theory"
+root = "PdaColless"
+status = "todo"
+
+[[paper]]
+id = "bauman2026-expected"
+family = 6
+order = 28
+authors = "Bauman, Rosenberg"
+year = "2026"
+title = "Expected value of the Sackin index under biased speciation models"
+url = "https://doi.org/10.1007/s00285-026-02465-4"
+kind = "theory"
+root = "Bauman2026Expected"
+status = "todo"
+
+[[paper]]
+id = "kleinbolting2026"
+family = 6
+order = 29
+authors = "Kleinbölting, Goldenfeld, Berg"
+year = "2026"
+title = "Power-laws in phylogenetic trees and the preferential coalescent"
+url = "https://doi.org/10.1103/5n1r-1vkb"
+kind = "theory"
+root = "Kleinbolting2026"
+status = "todo"

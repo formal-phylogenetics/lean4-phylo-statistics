@@ -4,7 +4,8 @@
 
 Lean 4 formalizations of papers on what phylogenetic inference can and cannot achieve from finite
 data: fast convergence and sample complexity, consistency and its failure when the model is wrong,
-gene-tree discordance, and tests near singularities and boundaries.
+gene-tree discordance, inference under models of insertion and deletion, tests near singularities
+and boundaries, and the random phylogenies that models of evolution generate.
 
 This repository is a hub of theory in the collection rooted at
 [lean4-phylogenetics](https://github.com/formal-phylogenetics/lean4-phylogenetics). It holds the
@@ -27,12 +28,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Fast convergence and information-theoretic sample complexity](#1-fast-convergence-and-information-theoretic-sample-complexity) | 11 | 0 | 0 | 0 | 11 |
-| [2. Statistical consistency and model misspecification](#2-statistical-consistency-and-model-misspecification) | 4 | 0 | 0 | 0 | 4 |
-| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 8 | 0 | 0 | 0 | 8 |
-| [4. Identifiability and consistency under insertion–deletion models](#4-identifiability-and-consistency-under-insertiondeletion-models) | 2 | 0 | 0 | 0 | 2 |
-| [5. Asymptotic inference near singularities and boundaries](#5-asymptotic-inference-near-singularities-and-boundaries) | 1 | 0 | 0 | 1 | 0 |
-| **All** | **26** | **0** | **0** | **1** | **25** |
+| [1. Fast convergence and information-theoretic sample complexity](#1-fast-convergence-and-information-theoretic-sample-complexity) | 34 | 0 | 0 | 0 | 34 |
+| [2. Statistical consistency and model misspecification](#2-statistical-consistency-and-model-misspecification) | 36 | 0 | 0 | 0 | 36 |
+| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 72 | 1 | 0 | 2 | 69 |
+| [4. Identifiability and consistency under insertion–deletion models](#4-identifiability-and-consistency-under-insertiondeletion-models) | 10 | 0 | 0 | 0 | 10 |
+| [5. Asymptotic inference near singularities and boundaries](#5-asymptotic-inference-near-singularities-and-boundaries) | 3 | 0 | 0 | 1 | 2 |
+| [6. Random phylogenies](#6-random-phylogenies) | 29 | 0 | 0 | 1 | 28 |
+| **All** | **184** | **1** | **0** | **4** | **179** |
 
 <!-- END catalog:summary -->
 
@@ -49,42 +51,203 @@ the sample complexity of ASTRAL is with ASTRAL, in
 
 - [ ] Erdős, Steel, Székely, Warnow (1999), [A Few Logs Suffice to Build (Almost) All Trees (I)](https://doi.org/10.1002/(SICI)1098-2418(199903)14:2%3C153::AID-RSA3%3E3.0.CO;2-R)
 - [ ] Erdős, Steel, Székely, Warnow (1999), [A Few Logs Suffice to Build (Almost) All Trees: Part II](https://doi.org/10.1016/S0304-3975(99)00028-6)
+- [ ] Evans et al. (2000), [Broadcasting on trees and the Ising model](https://doi.org/10.1214/aoap/1019487349)
 - [ ] Warnow, Moret, St. John (2001), [Absolute Convergence: True Trees from Short Sequences](https://dl.acm.org/doi/10.5555/365411.365443)
 - [ ] Nakhleh et al. (2001), [Designing Fast Converging Phylogenetic Methods](https://doi.org/10.1093/bioinformatics/17.suppl_1.s190)
+- [ ] Mossel (2001), [Reconstruction on Trees: Beating the Second Eigenvalue](https://doi.org/10.1214/aoap/998926994)
+- [ ] Moret, Roshan, Warnow (2002), [Sequence-Length Requirements for Phylogenetic Methods](https://doi.org/10.1007/3-540-45784-4_26)
+- [ ] Mossel, Peres (2003), [Information flow on trees](https://doi.org/10.1214/aoap/1060202828)
 - [ ] Mossel (2004), [Phase Transitions in Phylogeny](https://doi.org/10.1090/S0002-9947-03-03382-8)
+- [ ] Mossel, Steel (2004), [A phase transition for a random cluster model on phylogenetic trees](https://doi.org/10.1016/j.mbs.2003.10.004)
+- [ ] Janson, Mossel (2004), [Robust reconstruction on trees is determined by the second eigenvalue](https://doi.org/10.1214/009117904000000153)
+- [ ] Mézard, Montanari (2005), [Reconstruction on Trees and Spin Glass Transition](https://doi.org/10.1007/s10955-006-9162-3)
+- [ ] Lacey, Chang (2006), [A signal-to-noise analysis of phylogeny estimation by neighbor-joining: Insufficiency of polynomial length sequences](https://doi.org/10.1016/j.mbs.2005.11.003)
+- [ ] Daskalakis, Mossel, Roch (2006), [Optimal phylogenetic reconstruction](https://doi.org/10.1145/1132516.1132540)
 - [ ] Mossel (2007), [Distorted Metrics on Trees and Phylogenetic Forests](https://doi.org/10.1109/TCBB.2007.1010)
+- [ ] Roch (2008), [Sequence Length Requirement of Distance-Based Phylogeny Reconstruction: Breaking the Polynomial Barrier](https://doi.org/10.1109/focs.2008.77)
 - [ ] Roch (2010), [Toward Extracting All Phylogenetic Information from Matrices of Evolutionary Distances](https://doi.org/10.1126/science.1182300)
+- [ ] Bhatnagar, Maneva (2011), [A Computational Method for Bounding the Probability of Reconstruction on Trees](https://doi.org/10.1137/090751244)
 - [ ] Daskalakis, Mossel, Roch (2011), [Evolutionary Trees and the Ising Model on the Bethe Lattice: A Proof of Steel's Conjecture](https://doi.org/10.1007/s00440-009-0246-2)
 - [ ] Mossel, Roch, Sly (2011), [On the Inference of Large Phylogenies with Long Branches: How Long Is Too Long?](https://doi.org/10.1007/s11538-010-9584-6)
+- [ ] Peres, Roch (2011), [Reconstruction on Trees: Exponential Moment Bounds for Linear Estimators](https://doi.org/10.1214/ecp.v16-1630)
+- [ ] Hyun, Burgos (2012), [Examining the Sample Complexity of the Maximum Likelihood Estimator in Phylogenetic Tree Reconstruction](https://www.semanticscholar.org/paper/8e2631544542afb92ed44c69ad0da27945d5ea6f)
 - [ ] Gronau, Moran, Snir (2012), [Fast and Reliable Reconstruction of Phylogenetic Trees with Indistinguishable Edges](https://doi.org/10.1002/rsa.20372)
+- [ ] Dasarathy, Nowak, Roch (2014), [New sample complexity bounds for phylogenetic inference from multiple loci](https://doi.org/10.1109/isit.2014.6875191)
+- [ ] Xi et al. (2015), [Stochastic safety radius on Neighbor-Joining method and Balanced Minimal Evolution on small trees](https://arxiv.org/abs/1507.08734)
 - [ ] Roch, Sly (2017), [Phase Transition in the Sample Complexity of Likelihood-Based Phylogeny Inference](https://doi.org/10.1007/s00440-017-0793-x)
+- [ ] Roch (2019), [Hands-on Introduction to Sequence-Length Requirements in Phylogenetics](https://doi.org/10.1007/978-3-030-10837-3_4)
+- [ ] Davidson, del Campo (2020), [Combinatorial and Computational Investigations of Neighbor-Joining Bias](https://doi.org/10.3389/fgene.2020.584785)
+- [ ] Koehler, Mossel (2021), [Reconstruction on Trees and Low-Degree Polynomials](https://arxiv.org/abs/2109.06915)
+- [ ] Fan, Legried, Roch (2022), [An impossibility result for phylogeny reconstruction from k-mer counts](https://doi.org/10.1214/22-aap1805)
+- [ ] Mossel, Sly, Sohn (2023), [Exact Phase Transitions for Stochastic Block Models and Reconstruction on Trees](https://doi.org/10.1145/3564246.3585155)
+- [ ] Arvanitakis et al. (2026), [Optimal Phylogenetic Reconstruction from Sampled Quartets](https://doi.org/10.1145/3798129.3800885)
+- [ ] Lee (2026), [Robust Reconstruction on Trees with a Growing Alphabet](https://arxiv.org/abs/2609.33263)
+- [ ] OpenAI (2026), [The Reconstruction Threshold for the Ferromagnetic Four-State Potts Model](https://github.com/openai/math/tree/main/preprints/The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026)
 
 ### 2. Statistical consistency and model misspecification
 
 - [ ] Felsenstein (1978), [Cases in Which Parsimony or Compatibility Methods Will Be Positively Misleading](https://doi.org/10.2307/2412923)
+- [ ] Cavender (1981), [Tests of phylogenetic hypotheses under generalized models](https://doi.org/10.1016/0025-5564(81)90087-0)
+- [ ] Charleston, Hendy, Penny (1993), [Neighbor-Joining Uses the Optimal Weight for Net Divergence](https://doi.org/10.1006/mpev.1993.1002)
+- [ ] Rzhetsky, Nei (1993), [Theoretical foundation of the minimum-evolution method of phylogenetic inference.](https://doi.org/10.1093/oxfordjournals.molbev.a040056)
+- [ ] Yang (1994), [Statistical Properties of the Maximum Likelihood Method of Phylogenetic Estimation and Comparison with Distance Matrix Methods](https://doi.org/10.2307/2413672)
+- [ ] Steel (1994), [The Maximum Likelihood Point for a Phylogenetic Tree is not Unique](https://doi.org/10.2307/2413552)
+- [ ] Chang (1996), [Inconsistency of evolutionary tree topology reconstruction methods when substitution rates vary across characters](https://doi.org/10.1016/0025-5564(95)00172-7)
+- [ ] Givnish, Sytsma (1997), [Consistency, Characters, and the Likelihood of Correct Phylogenetic Inference](https://doi.org/10.1006/mpev.1997.0409)
+- [ ] Rogers (1997), [On the Consistency of Maximum Likelihood Estimation of Phylogenetic Trees from Nucleotide Sequences](https://doi.org/10.2307/2413629)
+- [ ] Chor et al. (2000), [Multiple maxima of likelihood in phylogenetic trees](https://doi.org/10.1145/332306.332353)
+- [ ] Chor et al. (2000), [Multiple Maxima of Likelihood in Phylogenetic Trees: An Analytic Approach](https://doi.org/10.1093/oxfordjournals.molbev.a026252)
+- [ ] Swofford et al. (2001), [Bias in Phylogenetic Estimation and Its Relevance to the Choice between Parsimony and Likelihood Methods](https://doi.org/10.1080/106351501750435086)
+- [ ] Rogers (2001), [Maximum Likelihood Estimation of Phylogenetic Trees Is Consistent When Substitution Rates Vary According to the Invariable Sites plus Gamma Distribution](https://doi.org/10.1080/106351501753328839)
+- [ ] Hendy, Holland (2003), [Upper bounds on maximum likelihood for phylogenetic trees.](https://doi.org/10.1093/bioinformatics/btg1062)
+- [ ] Susko (2004), [On Inconsistency of the Neighbor-Joining, Least Squares, and Minimum Evolution Estimation When Substitution Processes Are Incorrectly Modeled](https://doi.org/10.1093/molbev/msh159)
 - [ ] Kolaczkowski, Thornton (2004), [Performance of Maximum Parsimony and Likelihood Phylogenetics When Evolution Is Heterogeneous](https://doi.org/10.1038/nature02917)
+- [ ] Zhou et al. (2006), [Evidence of Multiple Maximum Likelihood Points for a Phylogenetic Tree](https://doi.org/10.1109/bibe.2006.253334)
+- [ ] Steel, Penny (2006), [Maximum parsimony and the phylogenetic information in multistate characters](https://doi.org/10.1093/acprof:oso/9780199297306.003.0009)
+- [ ] Britton et al. (2007), [Bayesian support is larger than bootstrap support in phylogenetic inference: a mathematical argument](https://doi.org/10.1093/imammb/dqm008)
 - [ ] Štefankovič, Vigoda (2007), [Pitfalls of Heterogeneous Processes for Phylogenetic Reconstruction](https://doi.org/10.1080/10635150701245388)
+- [ ] Kolaczkowski, Thornton (2009), [Long-Branch Attraction Bias and Inconsistency in Bayesian Phylogenetics](https://doi.org/10.1371/journal.pone.0007891)
+- [ ] Fischer, Thatte (2010), [Revisiting an Equivalence Between Maximum Parsimony and Maximum Likelihood Methods in Phylogenetics](https://doi.org/10.1007/s11538-009-9446-2)
 - [ ] Steel (2011), [Can We Avoid "SIN" in the House of "No Common Mechanism"?](https://doi.org/10.1093/sysbio/syq069)
+- [ ] Susko (2011), [Large Sample Approximations of Probabilities of Correct Evolutionary Tree Estimation and Biases of Maximum Likelihood Estimation](https://doi.org/10.2202/1544-6115.1626)
+- [ ] Simmons (2012), [Misleading results of likelihood‐based phylogenetic analyses in the presence of missing data](https://doi.org/10.1111/j.1096-0031.2011.00375.x)
+- [ ] Doerr et al. (2012), [Stochastic errors vs. modeling errors in distance based phylogenetic reconstructions](https://doi.org/10.1186/1748-7188-7-22)
+- [ ] Steel (2013), [Consistency of Bayesian inference of resolved phylogenetic trees](https://doi.org/10.1016/j.jtbi.2013.08.012)
+- [ ] Roychoudhury (2014), [Consistency of the Maximum Likelihood Estimator of Evolutionary Tree](https://arxiv.org/abs/1405.0760)
+- [ ] Scotland, Steel (2015), [Circumstances in Which Parsimony but not Compatibility will be Provably Misleading](https://doi.org/10.1093/sysbio/syv008)
+- [ ] RoyChoudhury, Willis, Bunge (2015), [Consistency of a phylogenetic tree maximum likelihood estimator](https://doi.org/10.1016/j.jspi.2015.01.001)
+- [ ] Dinh et al. (2016), [Consistency and convergence rate of phylogenetic inference via regularization](https://doi.org/10.1214/17-aos1592)
+- [ ] Brower (2017), [Statistical consistency and phylogenetic inference: a brief review](https://doi.org/10.1111/cla.12216)
+- [ ] Xia (2018), [Starless bias and parameter-estimation bias in the likelihood-based phylogenetic method](https://doi.org/10.3934/genet.2018.4.212)
+- [ ] Shaw, Dinh, Matsen (2019), [Joint Maximum Likelihood of Phylogeny and Ancestral States Is Not Consistent](https://doi.org/10.1093/molbev/msz128)
+- [ ] Kirichenko, Kelly, Koskela (2025), [Asymptotic Guarantees for Bayesian Phylogenetic Tree Reconstruction](https://doi.org/10.1080/01621459.2025.2485359)
+- [ ] Ferretti et al. (2026), [Biased Estimates of Phylogenetic Branch Lengths Resulting from the Discretised Gamma Model of Site Rate Heterogeneity](https://doi.org/10.1093/sysbio/syag037)
 
 ### 3. Gene-tree discordance and limits of species-tree inference
 
+- [ ] Hudson (1983), [Properties of a neutral allele model with intragenic recombination](https://doi.org/10.1016/0040-5809(83)90013-8)
+- [ ] Pamilo, Nei (1988), [Relationships between gene trees and species trees](https://doi.org/10.1093/oxfordjournals.molbev.a040517)
 - [ ] Takahata (1989), [Gene Genealogy in Three Related Populations: Consistency Probability Between Gene and Population Trees](https://doi.org/10.1093/genetics/122.4.957)
+- [ ] Simonsen, Churchill (1997), [A Markov Chain Model of Coalescence with Recombination](https://doi.org/10.1006/tpbi.1997.1307)
+- [ ] Griffiths, Marjoram (1997), [An Ancestral Recombination Graph](https://doi.org/10.1007/978-1-4757-2609-1_16)
+- [ ] Maddison (1997), [Gene Trees in Species Trees](https://doi.org/10.1093/sysbio/46.3.523)
+- [ ] Rosenberg (2002), [The probability of topological concordance of gene trees and species trees.](https://doi.org/10.1006/tpbi.2001.1568)
+- [ ] Degnan, Salter (2005), [Gene Tree Distributions Under the Coalescent Process](https://doi.org/10.1111/j.0014-3820.2005.tb00891.x), partly covered by lean4-phylogenetics
 - [ ] Degnan, Rosenberg (2006), [Discordance of Species Trees with Their Most Likely Gene Trees](https://doi.org/10.1371/journal.pgen.0020068)
+- [ ] Slatkin, Pollack (2006), [The Concordance of Gene Trees and Species Trees at Two Linked Loci](https://doi.org/10.1534/genetics.105.049593)
 - [ ] Kubatko, Degnan (2007), [Inconsistency of Phylogenetic Estimates from Concatenated Data Under Coalescence](https://doi.org/10.1080/10635150601146041)
+- [ ] Rosenberg, Tao (2008), [Discordance of Species Trees with Their Most Likely Gene Trees: The Case of Five Taxa](https://doi.org/10.1080/10635150801905535)
+- [ ] Degnan, Rosenberg (2009), [Gene tree discordance, phylogenetic inference and the multispecies coalescent](https://doi.org/10.1016/j.tree.2009.01.009)
+- [ ] McCormack, Huang, Knowles (2009), [Maximum Likelihood Estimates of Species Trees: How Accuracy of Phylogenetic Inference Depends upon the Divergence History and Sampling Design](https://doi.org/10.1093/sysbio/syp045)
+- [ ] Rosenberg, Degnan (2010), [Coalescent histories for discordant gene trees and species trees](https://doi.org/10.1016/j.tpb.2009.12.004)
+- [x] Allman, Degnan, Rhodes (2011), [Identifying the Rooted Species Tree from the Distribution of Unrooted Gene Trees Under the Coalescent](https://doi.org/10.1007/s00285-010-0355-7): [lean4-allman2011](https://github.com/formal-phylogenetics/lean4-allman2011)
+- [ ] Kreidl (2011), [Note on expected internode distances for gene trees in species trees](https://arxiv.org/abs/1108.5154)
+- [ ] Sebastien (2012), [AN ANALYTICAL COMPARISON OF MULTILOCUS METHODS UNDER THE MULTISPECIES COALESCENT: THE THREE-TAXON CASE](https://doi.org/10.1142/9789814447973_0029)
+- [ ] Heled (2012), [Sequence diversity under the multispecies coalescent with Yule process and constant population size](https://doi.org/10.1016/j.tpb.2011.12.007)
 - [ ] Degnan (2013), [Anomalous Unrooted Gene Trees](https://doi.org/10.1093/sysbio/syt023)
+- [ ] Rosenberg (2013), [Discordance of Species Trees with Their Most Likely Gene Trees: A Unifying Principle](https://doi.org/10.1093/molbev/mst160)
+- [ ] Disanto, Rosenberg (2014), [On the number of ranked species trees producing anomalous ranked gene trees](https://arxiv.org/abs/1407.2976)
+- [ ] Jewett, Rosenberg (2014), [Theory and applications of a deterministic approximation to the coalescent model](https://doi.org/10.1016/j.tpb.2013.12.007)
+- [ ] Disanto, Rosenberg (2015), [Asymptotic properties of the number of matching coalescent histories for caterpillar-like families of species trees](https://arxiv.org/abs/1503.05791)
+- [ ] Disanto, Rosenberg (2015), [Coalescent histories for lodgepole species trees](https://arxiv.org/abs/1503.03560)
 - [ ] Roch, Steel (2015), [Likelihood-Based Tree Reconstruction on a Concatenation of Aligned Sequence Data Sets Can Be Statistically Inconsistent](https://doi.org/10.1016/j.tpb.2014.12.005)
+- [ ] Roch, Warnow (2015), [On the Robustness to Gene Tree Estimation Error (or lack thereof) of Coalescent-Based Species Tree Methods](https://doi.org/10.1093/sysbio/syv016)
+- [ ] Degnan, Rhodes (2015), [There are no caterpillars in a wicked forest](https://doi.org/10.1016/j.tpb.2015.08.007)
+- [ ] DeGiorgio, Rosenberg (2016), [Consistency and inconsistency of consensus methods for inferring species trees from gene trees in the presence of ancestral population structure](https://doi.org/10.1016/j.tpb.2016.02.002)
+- [ ] Zhu, Degnan (2016), [Displayed Trees Do Not Determine Distinguishability Under the Network Multispecies Coalescent](https://doi.org/10.1093/sysbio/syw097)
+- [ ] Tian, Kubatko (2016), [Distribution of coalescent histories under the coalescent model with gene flow](https://doi.org/10.1016/j.ympev.2016.08.024)
+- [ ] Disanto, Rosenberg (2016), [Enumeration of ancestral configurations for matching gene trees and species trees](https://arxiv.org/abs/1610.07549)
 - [ ] Solís-Lemus, Yang, Ané (2016), [Inconsistency of Species Tree Methods Under Gene Flow](https://doi.org/10.1093/sysbio/syw030)
+- [ ] Mehta, Bryant, Rosenberg (2016), [The probability of monophyly of a sample of gene lineages on a species tree](https://doi.org/10.1073/pnas.1601074113)
+- [ ] Mossel, Roch (2017), [Distance-based species tree estimation under the coalescent: Information-theoretic trade-off between number of loci and sequence length](https://doi.org/10.1214/16-aap1273)
+- [ ] Tian, Kubatko (2017), [Expected pairwise congruence among gene trees under the coalescent model](https://doi.org/10.1016/j.ympev.2016.09.023)
+- [ ] Mikheev, Miheev (2017), [Species Trees Forcing Parsimony to Fail](https://arxiv.org/abs/1703.05810)
+- [ ] Nute, Chou (2017), [Statistical Consistency of Coalescent-Based Species Tree Methods Under Models of Missing Data](https://doi.org/10.1007/978-3-319-67979-2_15)
+- [ ] Platt (2017), [Time-conditional properties of branches in coalescent gene trees](https://doi.org/10.1101/189209)
+- [ ] Roch (2018), [On the variance of internode distance under the multispecies coalescent](https://arxiv.org/abs/1812.08357)
+- [ ] Guerrero, Hahn (2018), [Quantifying the risk of hemiplasy in phylogenetic inference](https://doi.org/10.1073/pnas.1811268115)
+- [ ] Long, Kubatko (2018), [The Effect of Gene Flow on Coalescent-based Species-Tree Inference](https://doi.org/10.1093/sysbio/syy020)
 - [ ] Nute et al. (2018), [The Performance of Coalescent-Based Species Tree Estimation Methods Under Models of Missing Data](https://doi.org/10.1186/s12864-018-4619-8)
+- [ ] Disanto, Rosenberg (2019), [Enumeration of compact coalescent histories for matching gene trees and species trees](https://doi.org/10.1007/s00285-018-1271-5)
+- [ ] Disanto, Munarini (2019), [Local height in weighted Dyck models of random walks and the variability of the number of coalescent histories for caterpillar-shaped gene trees and species trees](https://doi.org/10.1007/s42452-019-0564-7)
 - [ ] Roch, Nute, Warnow (2019), [Long-Branch Attraction in Species Tree Estimation: Inconsistency of Partitioned Likelihood and Topology-Based Summary Methods](https://doi.org/10.1093/sysbio/syy061)
+- [ ] Allman, Mitchell, Rhodes (2020), [Gene tree discord, simplex plots, and statistical tests under the coalescent](https://doi.org/10.1101/2020.02.13.948083)
+- [ ] Kim, Rosenberg, Degnan (2020), [Probabilities of Unranked and Ranked Anomaly Zones under Birth–Death Models](https://doi.org/10.1093/molbev/msz305)
+- [ ] Himwich, Rosenberg (2020), [Roadblocked monotonic paths and the enumeration of coalescent histories for non-matching caterpillar gene trees and species trees](https://doi.org/10.1016/j.aam.2019.101939)
+- [ ] Disanto et al. (2020), [The distributions under two species-tree models of the number of root ancestral configurations for matching gene trees and species trees](https://arxiv.org/abs/2006.09106)
+- [ ] Lappo, Rosenberg (2021), [A lattice structure for ancestral configurations arising from the relationship between gene trees and species trees](https://doi.org/10.1016/j.dam.2023.09.033)
+- [ ] Truszkowski, Scornavacca, Pardi (2021), [Computing the probability of gene trees concordant with the species tree in the multispecies coalescent](https://doi.org/10.1016/j.tpb.2020.12.002)
+- [ ] Alimpiev, Rosenberg (2021), [Enumeration of coalescent histories for caterpillar species trees and p-pseudocaterpillar gene trees](https://doi.org/10.1016/j.aam.2021.102265)
+- [ ] Jiao, Flouri, Yang (2021), [Multispecies coalescent and its applications to infer species phylogenies and cross-species gene flow](https://doi.org/10.1093/nsr/nwab127)
+- [ ] Mirarab, Nakhleh, Warnow (2021), [Multispecies Coalescent: Theory and Applications in Phylogenetics](https://doi.org/10.1146/annurev-ecolsys-012121-095340)
+- [ ] Hill, Roch (2021), [On the Effect of Intralocus Recombination on Triplet-Based Species Tree Estimation](https://doi.org/10.1101/2021.11.06.467557)
+- [ ] Alanzi, Degnan (2021), [Statistical inconsistency of the unrooted minimize deep coalescence criterion](https://doi.org/10.1371/journal.pone.0251107)
+- [ ] Dasarathy et al. (2022), [A stochastic Farris transform for genetic data under the multispecies coalescent with applications to data requirements](https://doi.org/10.1007/s00285-022-01731-5)
+- [ ] Hill, Roch (2022), [Inconsistency of Triplet-Based and Quartet-Based Species Tree Estimation under Intralocus Recombination](https://doi.org/10.1089/cmb.2022.0265)
+- [ ] Sivaraman, Sengothai (2022), [Mathematics of coalescent gene trees](https://doi.org/10.53730/ijhs.v6ns1.6146)
+- [ ] Richards, Kubatko (2022), [Site pattern probabilities under the multispecies coalescent and a relaxed molecular clock: Theory and applications](https://doi.org/10.1016/j.jtbi.2022.111078)
+- [ ] Legried (2023), [Anomaly zones for uniformly sampled gene trees under the gene duplication and loss model](https://arxiv.org/abs/2309.01663)
+- [ ] Liu et al. (2023), [Short branch attraction in phylogenomic inference under the multispecies coalescent](https://doi.org/10.3389/fevo.2023.1134764)
+- [ ] Disanto et al. (2023), [The distributions under two species-tree models of the total number of ancestral configurations for matching gene trees and species trees](https://arxiv.org/abs/2305.04192)
+- [ ] Ané et al. (2024), [Anomalous networks under the multispecies coalescent: theory and prevalence](https://doi.org/10.1007/s00285-024-02050-7)
+- [ ] Aliatimis et al. (2025), [Covariance Decomposition for Distance Based Species Tree Estimation](https://arxiv.org/abs/2506.16425)
+- [ ] Hill, Roch (2025), [Lower Bounds on the Sample Complexity of Species Tree Estimation when Substitution Rates Vary Across Loci](https://doi.org/10.1007/s11538-025-01533-y)
+- [ ] Dinh, Baños (2025), [Misspecification Strikes: ASTRAL Can Mislead in the Presence of Hybridization, Even for Nonanomalous Scenarios](https://doi.org/10.1093/molbev/msaf049), partly covered by lean4-tob-qmc
+- [ ] McNulty (2026), [An Improved Bipartition Cover Bound for the Multispecies Coalescent Model](https://arxiv.org/abs/2604.09509)
+- [ ] Marsot, Boussau, de Vienne (2026), [Horizontal transfers can reveal ghost birth events and complete species trees](https://doi.org/10.64898/2026.10.12.758438)
+- [ ] random-notes contributors (2026), [How large can a wicked forest be? Sharp growth for rooted and unrooted observations, finite extrema, and species-tree recovery](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/wicked-forests/paper.tex)
+- [ ] He, Scornavacca, Chan (2026), [The effect of gene tree dependence on summary methods for species tree inference](https://doi.org/10.24072/pcjournal.694)
 
 ### 4. Identifiability and consistency under insertion–deletion models
 
 - [ ] Thatte (2006), [Invertibility of the TKF Model of Sequence Evolution](https://doi.org/10.1016/j.mbs.2005.12.025)
+- [ ] Denton, Wheeler (2012), [Indel information eliminates trivial sequence alignment in maximum likelihood phylogenetic analysis](https://doi.org/10.1111/j.1096-0031.2012.00402.x)
+- [ ] Warnow (2012), [Standard Maximum Likelihood Analyses of Alignments with Gaps Can Be Statistically Inconsistent](https://doi.org/10.1371/currents.RRN1308)
+- [ ] Daskalakis, Roch (2013), [Alignment-free phylogenetic reconstruction: Sample complexity via a branching process analysis](https://doi.org/10.1214/12-aap852)
+- [ ] Hossain et al. (2015), [Evidence of Statistical Inconsistency of Phylogenetic Methods in the Presence of Multiple Sequence Alignment Uncertainty](https://doi.org/10.1093/gbe/evv127)
+- [ ] Truszkowski, Goldman (2015), [Maximum Likelihood Phylogenetic Inference is Consistent on Multiple Sequence Alignments, with or without Gaps](https://doi.org/10.1093/sysbio/syv089)
+- [ ] Ganesh, Zhang (2019), [Optimal sequence length requirements for phylogenetic tree reconstruction with indels](https://doi.org/10.1145/3313276.3316345)
 - [ ] Fan, Legried, Roch (2020), [Impossibility of Consistent Distance Estimation from Sequence Lengths Under the TKF91 Model](https://doi.org/10.1007/s11538-020-00801-3)
+- [ ] Fan, Roch (2020), [Statistically consistent and computationally efficient inference of ancestral DNA sequences in the TKF91 model under dense taxon sampling.](https://doi.org/10.1007/s11538-020-00693-3)
+- [ ] Xue, Legried, Fan (2026), [Joint Identifiability of Ancestral Sequence, Phylogeny, and Mutation Rates Under an Indel Model](https://doi.org/10.1177/15578666261504447)
 
 ### 5. Asymptotic inference near singularities and boundaries
 
+- [ ] Steel, Matsen (2007), [The Bayesian "Star Paradox" Persists for Long Finite Sequences](https://doi.org/10.1093/molbev/msm028)
 - [ ] Mitchell, Allman, Rhodes (2019), [Hypothesis Testing Near Singularities and Boundaries](https://doi.org/10.1214/19-EJS1576), partly covered by lean4-phylo-network
+- [ ] Jaffe (2026), [Phylogenetic Inference and the Stickiness of Fr\'echet Means, via Precise Asymptotics of an Embedded Random Walk](https://arxiv.org/abs/2609.24816)
+
+### 6. Random phylogenies
+
+- [ ] Yule (1925), [A Mathematical Theory of Evolution, Based on the Conclusions of Dr. J. C. Willis, F.R.S.](https://doi.org/10.1098/rstb.1925.0002)
+- [ ] Ewens (1972), [The sampling theory of selectively neutral alleles](https://doi.org/10.1016/0040-5809(72)90035-4)
+- [ ] Watterson (1975), [On the number of segregating sites in genetical models without recombination](https://doi.org/10.1016/0040-5809(75)90020-9)
+- [ ] Kingman (1982), [The Coalescent](https://doi.org/10.1016/0304-4149(82)90011-4), partly covered by lean4-phylogenetics
+- [ ] Tajima (1983), [Evolutionary relationship of DNA sequences in finite populations](https://doi.org/10.1093/genetics/105.2.437)
+- [ ] Tavaré (1984), [Line-of-descent and genealogical processes, and their applications in population genetics models](https://doi.org/10.1016/0040-5809(84)90027-3)
+- [ ] Rogers (1994), [CENTRAL MOMENTS AND PROBABILITY DISTRIBUTION OF COLLESS'S COEFFICIENT OF TREE IMBALANCE](https://doi.org/10.1111/j.1558-5646.1994.tb02230.x)
+- [ ] Aldous (1996), [Probability Distributions on Cladograms](https://www.stat.berkeley.edu/~aldous/Papers/me69.pdf)
+- [ ] McKenzie, Steel (2000), [Distributions of cherries for two models of trees](https://doi.org/10.1016/s0025-5564(99)00060-7)
+- [ ] Aldous (2001), [Stochastic models and descriptive statistics for phylogenetic trees, from Yule to today](https://doi.org/10.1214/ss/998929474)
+- [ ] Blum, François (2005), [On statistical tests of phylogenetic tree imbalance: The Sackin and other indices revisited](https://doi.org/10.1016/j.mbs.2005.03.003)
+- [ ] Ford (2005), [Probabilities on Cladograms: Introduction to the Alpha Model](https://arxiv.org/abs/math/0511246)
+- [ ] Blum, François, Janson (2006), [The mean, variance and limiting distribution of two statistics sensitive to phylogenetic tree balance](https://doi.org/10.1214/105051606000000547)
+- [ ] Haas et al. (2008), [Continuum Tree Asymptotics of Discrete Fragmentations and Applications to Phylogenetic Models](https://doi.org/10.1214/07-AOP377)
+- [ ] Steel (2012), [Root location in random trees: a polarity property of all sampling consistent phylogenetic models except one](https://doi.org/10.1016/j.ympev.2012.06.022)
+- [ ] Lambert, Stadler (2013), [Birth–death models and coalescent point processes: The shape and probability of reconstructed phylogenies](https://doi.org/10.1016/j.tpb.2013.10.002)
+- [ ] Disanto, Wiehe (2013), [Exact enumeration of cherries and pitchforks in ranked trees under the coalescent model](https://doi.org/10.1016/j.mbs.2013.01.010)
+- [ ] Cardona, Mir, Rosselló (2013), [Exact Formulas for the Variance of Several Balance Indices Under the Yule Model](https://doi.org/10.1007/s00285-012-0615-9)
+- [ ] Heled, Drummond (2014), [Calibrated Birth–Death Phylogenetic Time-Tree Priors for Bayesian Inference](https://doi.org/10.1093/sysbio/syu089)
+- [ ] Choi, Thompson, Wu (2020), [On cherry and pitchfork distributions of random rooted and unrooted phylogenetic trees.](https://doi.org/10.1016/j.tpb.2020.02.001)
+- [ ] King, Rosenberg (2021), [A simple derivation of the mean of the Sackin index of tree balance under the uniform model on rooted binary labeled trees](https://doi.org/10.1016/j.mbs.2021.108688)
+- [ ] Crespo, Posada, Wiuf (2021), [Coalescent models derived from birth–death processes](https://doi.org/10.1016/j.tpb.2021.09.003)
+- [ ] Goh, Fuchs, Zhang (2022), [Two results about the Sackin and Colless indices for phylogenetic trees and their shapes](https://doi.org/10.1007/s00285-022-01831-2)
+- [ ] Bienvenu (2025), [Mathematically tractable models of random phylogenetic networks: an overview of some recent developments](https://doi.org/10.1098/rstb.2023.0301)
+- [ ] Fuchs (2025), [Shape parameters of evolutionary trees in theoretical computer science](https://doi.org/10.1098/rstb.2023.0304)
+- [ ] Devroye et al. (2025), [Tree height and the asymptotic mean of the Colijn–Plazzotta rank of unlabeled binary rooted trees](https://doi.org/10.1007/s11538-025-01538-7)
+- [ ] random-notes contributors (2026), [Exact moments of the Colless index under the uniform phylogenetic tree model](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/pda-colless/paper.tex)
+- [ ] Bauman, Rosenberg (2026), [Expected value of the Sackin index under biased speciation models](https://doi.org/10.1007/s00285-026-02465-4)
+- [ ] Kleinbölting, Goldenfeld, Berg (2026), [Power-laws in phylogenetic trees and the preferential coalescent](https://doi.org/10.1103/5n1r-1vkb)
 
 <!-- END catalog:papers -->
 
