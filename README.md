@@ -144,7 +144,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Rosenberg, Degnan (2010), [Coalescent histories for discordant gene trees and species trees](https://doi.org/10.1016/j.tpb.2009.12.004)
 - [x] ★ Allman, Degnan, Rhodes (2011), [Identifying the Rooted Species Tree from the Distribution of Unrooted Gene Trees Under the Coalescent](https://doi.org/10.1007/s00285-010-0355-7): [lean4-allman2011](https://github.com/formal-phylogenetics/lean4-allman2011)
 - [ ] Kreidl (2011), [Note on expected internode distances for gene trees in species trees](https://arxiv.org/abs/1108.5154)
-- [ ] Sebastien (2012), [AN ANALYTICAL COMPARISON OF MULTILOCUS METHODS UNDER THE MULTISPECIES COALESCENT: THE THREE-TAXON CASE](https://doi.org/10.1142/9789814447973_0029)
+- [ ] Roch (2012), [AN ANALYTICAL COMPARISON OF MULTILOCUS METHODS UNDER THE MULTISPECIES COALESCENT: THE THREE-TAXON CASE](https://doi.org/10.1142/9789814447973_0029)
 - [ ] Heled (2012), [Sequence diversity under the multispecies coalescent with Yule process and constant population size](https://doi.org/10.1016/j.tpb.2011.12.007)
 - [ ] Degnan (2013), [Anomalous Unrooted Gene Trees](https://doi.org/10.1093/sysbio/syt023)
 - [ ] Rosenberg (2013), [Discordance of Species Trees with Their Most Likely Gene Trees: A Unifying Principle](https://doi.org/10.1093/molbev/mst160)

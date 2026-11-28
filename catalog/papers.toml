@@ -1142,15 +1142,15 @@ root = "Kreidl2011Expected"
 status = "todo"
 
 [[paper]]
-id = "sebastien2012"
+id = "roch2012"
 family = 3
 order = 18
-authors = "Sebastien"
+authors = "Roch"
 year = "2012"
 title = "AN ANALYTICAL COMPARISON OF MULTILOCUS METHODS UNDER THE MULTISPECIES COALESCENT: THE THREE-TAXON CASE"
 url = "https://doi.org/10.1142/9789814447973_0029"
 kind = "theory"
-root = "Sebastien2012"
+root = "Roch2012"
 status = "todo"
 
 [[paper]]
