@@ -28,13 +28,13 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Fast convergence and information-theoretic sample complexity](#1-fast-convergence-and-information-theoretic-sample-complexity) | 33 | 0 | 0 | 0 | 33 |
+| [1. Fast convergence and information-theoretic sample complexity](#1-fast-convergence-and-information-theoretic-sample-complexity) | 34 | 0 | 0 | 0 | 34 |
 | [2. Statistical consistency and model misspecification](#2-statistical-consistency-and-model-misspecification) | 35 | 0 | 0 | 0 | 35 |
-| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 70 | 1 | 0 | 2 | 67 |
-| [4. Identifiability and consistency under insertion–deletion models](#4-identifiability-and-consistency-under-insertiondeletion-models) | 10 | 0 | 0 | 0 | 10 |
+| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 73 | 1 | 0 | 2 | 70 |
+| [4. Identifiability and consistency under insertion–deletion models](#4-identifiability-and-consistency-under-insertiondeletion-models) | 11 | 0 | 0 | 0 | 11 |
 | [5. Asymptotic inference near singularities and boundaries](#5-asymptotic-inference-near-singularities-and-boundaries) | 3 | 0 | 0 | 1 | 2 |
 | [6. Random phylogenies](#6-random-phylogenies) | 28 | 0 | 0 | 1 | 27 |
-| **All** | **179** | **1** | **0** | **4** | **174** |
+| **All** | **184** | **1** | **0** | **4** | **179** |
 
 <!-- END catalog:summary -->
 
@@ -57,6 +57,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Warnow, Moret, St. John (2001), [Absolute Convergence: True Trees from Short Sequences](https://dl.acm.org/doi/10.5555/365411.365443)
 - [ ] Nakhleh et al. (2001), [Designing Fast Converging Phylogenetic Methods](https://doi.org/10.1093/bioinformatics/17.suppl_1.s190)
 - [ ] Mossel (2001), [Reconstruction on Trees: Beating the Second Eigenvalue](https://doi.org/10.1214/aoap/998926994)
+- [ ] Nakhleh et al. (2001), [The Performance of Phylogenetic Methods on Trees of Bounded Diameter](https://doi.org/10.1007/3-540-44696-6_17)
 - [ ] Moret, Roshan, Warnow (2002), [Sequence-Length Requirements for Phylogenetic Methods](https://doi.org/10.1007/3-540-45784-4_26)
 - [ ] Mossel, Peres (2003), [Information flow on trees](https://doi.org/10.1214/aoap/1060202828)
 - [ ] Mossel (2004), [Phase Transitions in Phylogeny](https://doi.org/10.1090/S0002-9947-03-03382-8)
@@ -152,12 +153,14 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Roch, Steel (2015), [Likelihood-Based Tree Reconstruction on a Concatenation of Aligned Sequence Data Sets Can Be Statistically Inconsistent](https://doi.org/10.1016/j.tpb.2014.12.005)
 - [ ] Roch, Warnow (2015), [On the Robustness to Gene Tree Estimation Error (or lack thereof) of Coalescent-Based Species Tree Methods](https://doi.org/10.1093/sysbio/syv016)
 - [ ] Degnan, Rhodes (2015), [There are no caterpillars in a wicked forest](https://doi.org/10.1016/j.tpb.2015.08.007)
+- [ ] Warnow (2015), [Concatenation Analyses in the Presence of Incomplete Lineage Sorting](https://doi.org/10.1371/currents.tol.8d41ac0f13d1abedf4c4a59f5d17b1f7)
 - [ ] DeGiorgio, Rosenberg (2016), [Consistency and inconsistency of consensus methods for inferring species trees from gene trees in the presence of ancestral population structure](https://doi.org/10.1016/j.tpb.2016.02.002)
 - [ ] Zhu, Degnan (2017), [Displayed Trees Do Not Determine Distinguishability Under the Network Multispecies Coalescent](https://doi.org/10.1093/sysbio/syw097)
 - [ ] Tian, Kubatko (2016), [Distribution of coalescent histories under the coalescent model with gene flow](https://doi.org/10.1016/j.ympev.2016.08.024)
 - [ ] Disanto, Rosenberg (2017), [Enumeration of Ancestral Configurations for Matching Gene Trees and Species Trees](https://doi.org/10.1089/cmb.2016.0159)
 - [ ] Solís-Lemus, Yang, Ané (2016), [Inconsistency of Species Tree Methods Under Gene Flow](https://doi.org/10.1093/sysbio/syw030)
 - [ ] Mehta, Bryant, Rosenberg (2016), [The probability of monophyly of a sample of gene lineages on a species tree](https://doi.org/10.1073/pnas.1601074113)
+- [ ] Uricchio, Warnow, Rosenberg (2016), [An analytical upper bound on the number of loci required for all splits of a species tree to appear in a set of gene trees](https://doi.org/10.1186/s12859-016-1266-4)
 - [ ] Mossel, Roch (2017), [Distance-based species tree estimation under the coalescent: Information-theoretic trade-off between number of loci and sequence length](https://doi.org/10.1214/16-aap1273)
 - [ ] Tian, Kubatko (2017), [Expected pairwise congruence among gene trees under the coalescent model](https://doi.org/10.1016/j.ympev.2016.09.023)
 - [ ] Mikheev, Miheev (2017), [Species Trees Forcing Parsimony to Fail](https://arxiv.org/abs/1703.05810)
@@ -173,6 +176,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Allman, Mitchell, Rhodes (2022), [Gene Tree Discord, Simplex Plots, and Statistical Tests under the Coalescent](https://doi.org/10.1093/sysbio/syab008)
 - [ ] Kim, Rosenberg, Degnan (2020), [Probabilities of Unranked and Ranked Anomaly Zones under Birth–Death Models](https://doi.org/10.1093/molbev/msz305)
 - [ ] Himwich, Rosenberg (2020), [Roadblocked monotonic paths and the enumeration of coalescent histories for non-matching caterpillar gene trees and species trees](https://doi.org/10.1016/j.aam.2019.101939)
+- [ ] Rhodes, Nute, Warnow (2020), [NJst and ASTRID are not statistically consistent under a random model of missing data](https://arxiv.org/abs/2001.07844)
 - [ ] Disanto et al. (2022), [The distributions under two species-tree models of the number of root ancestral configurations for matching gene trees and species trees](https://doi.org/10.1214/22-AAP1791)
 - [ ] Lappo, Rosenberg (2024), [A lattice structure for ancestral configurations arising from the relationship between gene trees and species trees](https://doi.org/10.1016/j.dam.2023.09.033)
 - [ ] Truszkowski, Scornavacca, Pardi (2021), [Computing the probability of gene trees concordant with the species tree in the multispecies coalescent](https://doi.org/10.1016/j.tpb.2020.12.002)
@@ -207,6 +211,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Ganesh, Zhang (2019), [Optimal sequence length requirements for phylogenetic tree reconstruction with indels](https://doi.org/10.1145/3313276.3316345)
 - [ ] Fan, Legried, Roch (2020), [Impossibility of Consistent Distance Estimation from Sequence Lengths Under the TKF91 Model](https://doi.org/10.1007/s11538-020-00801-3)
 - [ ] Fan, Roch (2020), [Statistically consistent and computationally efficient inference of ancestral DNA sequences in the TKF91 model under dense taxon sampling](https://doi.org/10.1007/s11538-020-00693-3)
+- [ ] Pattabiraman, Warnow (2021), [Profile Hidden Markov Models Are Not Identifiable](https://doi.org/10.1109/tcbb.2019.2933821)
 - [ ] Xue, Legried, Fan (2026), [Joint Identifiability of Ancestral Sequence, Phylogeny, and Mutation Rates Under an Indel Model](https://doi.org/10.1177/15578666261504447)
 
 ### 5. Asymptotic inference near singularities and boundaries
