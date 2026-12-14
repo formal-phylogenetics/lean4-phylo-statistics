@@ -30,11 +30,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Fast convergence and information-theoretic sample complexity](#1-fast-convergence-and-information-theoretic-sample-complexity) | 34 | 0 | 0 | 0 | 34 |
 | [2. Statistical consistency and model misspecification](#2-statistical-consistency-and-model-misspecification) | 35 | 0 | 0 | 0 | 35 |
-| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 73 | 1 | 0 | 3 | 69 |
+| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 73 | 1 | 0 | 4 | 68 |
 | [4. Identifiability and consistency under insertion–deletion models](#4-identifiability-and-consistency-under-insertiondeletion-models) | 11 | 0 | 0 | 0 | 11 |
 | [5. Asymptotic inference near singularities and boundaries](#5-asymptotic-inference-near-singularities-and-boundaries) | 3 | 0 | 0 | 1 | 2 |
 | [6. Random phylogenies](#6-random-phylogenies) | 28 | 0 | 0 | 1 | 27 |
-| **All** | **184** | **1** | **0** | **5** | **178** |
+| **All** | **184** | **1** | **0** | **6** | **177** |
 
 <!-- END catalog:summary -->
 
@@ -144,7 +144,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Kreidl (2011), [Note on expected internode distances for gene trees in species trees](https://arxiv.org/abs/1108.5154)
 - [ ] Roch (2012), [AN ANALYTICAL COMPARISON OF MULTILOCUS METHODS UNDER THE MULTISPECIES COALESCENT: THE THREE-TAXON CASE](https://doi.org/10.1142/9789814447973_0029)
 - [ ] Heled (2012), [Sequence diversity under the multispecies coalescent with Yule process and constant population size](https://doi.org/10.1016/j.tpb.2011.12.007)
-- [ ] Degnan (2013), [Anomalous Unrooted Gene Trees](https://doi.org/10.1093/sysbio/syt023)
+- [ ] Degnan (2013), [Anomalous Unrooted Gene Trees](https://doi.org/10.1093/sysbio/syt023), partly covered by lean4-astral, lean4-wastral
 - [ ] Rosenberg (2013), [Discordance of Species Trees with Their Most Likely Gene Trees: A Unifying Principle](https://doi.org/10.1093/molbev/mst160)
 - [ ] Disanto, Rosenberg (2014), [On the Number of Ranked Species Trees Producing Anomalous Ranked Gene Trees](https://doi.org/10.1109/TCBB.2014.2343977)
 - [ ] Jewett, Rosenberg (2014), [Theory and applications of a deterministic approximation to the coalescent model](https://doi.org/10.1016/j.tpb.2013.12.007)

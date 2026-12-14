@@ -1154,7 +1154,11 @@ title = "Anomalous Unrooted Gene Trees"
 url = "https://doi.org/10.1093/sysbio/syt023"
 kind = "theory"
 root = "Degnan2013"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-astral", what = "no anomalous unrooted gene tree on four taxa, which its Introduction states: the unrooted gene tree matching a binary species tree on four taxa is strictly the most probable, by the argument of Allman, Degnan, Rhodes 2011 (Astral/External/Degnan2013)" },
+  { repo = "lean4-wastral", what = "the probabilities (1 + 2θ)/3 of the matching unrooted quartet gene tree and (1 - θ)/3 of each other, for which wASTRAL cites it, proved from lean4-allman2011 and lean4-astral (Wastral/External/Degnan2013)" },
+]
 
 [[paper]]
 id = "rosenberg2013"
