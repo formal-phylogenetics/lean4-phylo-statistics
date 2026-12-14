@@ -1322,7 +1322,10 @@ title = "Inconsistency of Species Tree Methods Under Gene Flow"
 url = "https://doi.org/10.1093/sysbio/syw030"
 kind = "theory"
 root = "SolisLemus2016"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-aster", what = "the concordance factors of the 4-taxon network of Fig. 1 under independent inheritance of alleles, the anomalous gene tree of Table 1, set 1, with gamma = 0.3, and its absence when all alleles of a locus share a parent (Aster/External/SolisLemus2016)" },
+]
 
 [[paper]]
 id = "mehta2016"

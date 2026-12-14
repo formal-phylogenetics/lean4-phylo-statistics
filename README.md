@@ -30,11 +30,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Fast convergence and information-theoretic sample complexity](#1-fast-convergence-and-information-theoretic-sample-complexity) | 34 | 0 | 0 | 0 | 34 |
 | [2. Statistical consistency and model misspecification](#2-statistical-consistency-and-model-misspecification) | 35 | 0 | 0 | 0 | 35 |
-| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 73 | 1 | 0 | 2 | 70 |
+| [3. Gene-tree discordance and limits of species-tree inference](#3-gene-tree-discordance-and-limits-of-species-tree-inference) | 73 | 1 | 0 | 3 | 69 |
 | [4. Identifiability and consistency under insertion–deletion models](#4-identifiability-and-consistency-under-insertiondeletion-models) | 11 | 0 | 0 | 0 | 11 |
 | [5. Asymptotic inference near singularities and boundaries](#5-asymptotic-inference-near-singularities-and-boundaries) | 3 | 0 | 0 | 1 | 2 |
 | [6. Random phylogenies](#6-random-phylogenies) | 28 | 0 | 0 | 1 | 27 |
-| **All** | **184** | **1** | **0** | **4** | **179** |
+| **All** | **184** | **1** | **0** | **5** | **178** |
 
 <!-- END catalog:summary -->
 
@@ -158,7 +158,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Zhu, Degnan (2017), [Displayed Trees Do Not Determine Distinguishability Under the Network Multispecies Coalescent](https://doi.org/10.1093/sysbio/syw097)
 - [ ] Tian, Kubatko (2016), [Distribution of coalescent histories under the coalescent model with gene flow](https://doi.org/10.1016/j.ympev.2016.08.024)
 - [ ] Disanto, Rosenberg (2017), [Enumeration of Ancestral Configurations for Matching Gene Trees and Species Trees](https://doi.org/10.1089/cmb.2016.0159)
-- [ ] Solís-Lemus, Yang, Ané (2016), [Inconsistency of Species Tree Methods Under Gene Flow](https://doi.org/10.1093/sysbio/syw030)
+- [ ] Solís-Lemus, Yang, Ané (2016), [Inconsistency of Species Tree Methods Under Gene Flow](https://doi.org/10.1093/sysbio/syw030), partly covered by lean4-aster
 - [ ] Mehta, Bryant, Rosenberg (2016), [The probability of monophyly of a sample of gene lineages on a species tree](https://doi.org/10.1073/pnas.1601074113)
 - [ ] Uricchio, Warnow, Rosenberg (2016), [An analytical upper bound on the number of loci required for all splits of a species tree to appear in a set of gene trees](https://doi.org/10.1186/s12859-016-1266-4)
 - [ ] Mossel, Roch (2017), [Distance-based species tree estimation under the coalescent: Information-theoretic trade-off between number of loci and sequence length](https://doi.org/10.1214/16-aap1273)
