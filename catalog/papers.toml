@@ -1103,7 +1103,7 @@ root = "Allman2011"
 repo = "lean4-allman2011"
 status = "formalized"
 starred = true
-commit = "23a7a2c97e4ed486efd8b64a05c6a9097352b8ef"
+commit = "8341cf2f2d091844533c8b948ea62e132c064640"
 covered_by = [
   { repo = "lean4-phylogenetics", what = "its general parts: Kingman's coalescent with the probabilities `g_ij` and Tavaré's formula, the multispecies coalescent, coalescent histories and the polynomiality of gene tree probabilities (Section 3), and the determination of an unrooted tree by its quartets (Phylogenetics/Coalescent/, Phylogenetics/MSC/, Phylogenetics/Hierarchy/Quartets.lean)" },
 ]
