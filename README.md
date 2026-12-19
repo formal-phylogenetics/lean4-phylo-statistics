@@ -158,7 +158,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Zhu, Degnan (2017), [Displayed Trees Do Not Determine Distinguishability Under the Network Multispecies Coalescent](https://doi.org/10.1093/sysbio/syw097)
 - [ ] Tian, Kubatko (2016), [Distribution of coalescent histories under the coalescent model with gene flow](https://doi.org/10.1016/j.ympev.2016.08.024)
 - [ ] Disanto, Rosenberg (2017), [Enumeration of Ancestral Configurations for Matching Gene Trees and Species Trees](https://doi.org/10.1089/cmb.2016.0159)
-- [ ] Solís-Lemus, Yang, Ané (2016), [Inconsistency of Species Tree Methods Under Gene Flow](https://doi.org/10.1093/sysbio/syw030), partly covered by lean4-aster
+- [ ] Solís-Lemus, Yang, Ané (2016), [Inconsistency of Species Tree Methods Under Gene Flow](https://doi.org/10.1093/sysbio/syw030), partly covered by lean4-aster, lean4-phylo-network
 - [ ] Mehta, Bryant, Rosenberg (2016), [The probability of monophyly of a sample of gene lineages on a species tree](https://doi.org/10.1073/pnas.1601074113)
 - [ ] Uricchio, Warnow, Rosenberg (2016), [An analytical upper bound on the number of loci required for all splits of a species tree to appear in a set of gene trees](https://doi.org/10.1186/s12859-016-1266-4)
 - [ ] Mossel, Roch (2017), [Distance-based species tree estimation under the coalescent: Information-theoretic trade-off between number of loci and sequence length](https://doi.org/10.1214/16-aap1273)

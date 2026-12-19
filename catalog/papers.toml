@@ -1103,7 +1103,7 @@ root = "Allman2011"
 repo = "lean4-allman2011"
 status = "formalized"
 starred = true
-commit = "85e3e995b5e7a1407cc815a37c57e7d6ee4f8797"
+commit = "23a7a2c97e4ed486efd8b64a05c6a9097352b8ef"
 covered_by = [
   { repo = "lean4-phylogenetics", what = "its general parts: Kingman's coalescent with the probabilities `g_ij` and Tavaré's formula, the multispecies coalescent, coalescent histories and the polynomiality of gene tree probabilities (Section 3), and the determination of an unrooted tree by its quartets (Phylogenetics/Coalescent/, Phylogenetics/MSC/, Phylogenetics/Hierarchy/Quartets.lean)" },
 ]
@@ -1328,7 +1328,8 @@ kind = "theory"
 root = "SolisLemus2016"
 status = "partial"
 covered_by = [
-  { repo = "lean4-aster", what = "the concordance factors of the 4-taxon network of Fig. 1 under independent inheritance of alleles, the anomalous gene tree of Table 1, set 1, with gamma = 0.3, and its absence when all alleles of a locus share a parent (Aster/External/SolisLemus2016)" },
+  { repo = "lean4-phylo-network", what = "the 4-taxon network of Fig. 1 with its parameters, and the concordance factors of its quartet trees for every inheritance correlation (PhyloNetwork/External/SolisLemus2016)" },
+  { repo = "lean4-aster", what = "the anomalous gene tree of Table 1, set 1, with gamma = 0.3 under independent inheritance, and its absence when all alleles of a locus share a parent (Aster/External/SolisLemus2016)" },
 ]
 
 [[paper]]
